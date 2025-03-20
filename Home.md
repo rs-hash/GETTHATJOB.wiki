@@ -1,0 +1,59 @@
+## DSA
+1. Arrays
+1. Linked List
+1. Stack
+1. Queue
+1. Hash table
+1. Tree
+1. Graph
+1. Sorting
+1. Searching
+1. Top repeated leetcode
+## JS
+1. Fundamentals
+1. Async
+1. OOP
+1. FP
+1. ES6
+## HTML
+1. Fundamentals
+1. Accessibility
+## CSS
+1. CSS Fundamentals
+1. Flex, grid
+1. CSS Animations
+1. CSS in JS
+1. SASS LESS
+## UI Frameworks
+1. React
+1. Next.js
+1. Angular
+## System Design Architecture
+1. Client server architecture
+1. Web performance 
+1. CDN, caching
+1. Scalability
+1. Micro front end
+1. Jenkins CI CD
+1. modular architecture
+## Networking
+1. RESTful APIs
+1. websockets
+1. GraphQL
+1. HTTP 
+1. Authentication
+1. Security
+1. CORs, cookies
+
+## Tech
+Pick 2-3 key projects and explain
+1. Architecture decisions
+1. Performance
+1. why specific technologies
+1. key challenges
+1. leading projects
+1. production deployments
+
+## Behavioral
+
+
