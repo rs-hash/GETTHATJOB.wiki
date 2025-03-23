@@ -1,4 +1,5 @@
 ## DSA
+1. Big O
 1. Arrays
 1. Linked List
 1. Stack
