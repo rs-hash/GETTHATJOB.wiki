@@ -10,6 +10,7 @@
 1. Sorting
 1. Searching
 1. Top repeated leetcode
+1. [DSA-Patterns](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-Patterns)
 ## JS
 1. Fundamentals
 1. Async
