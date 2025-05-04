@@ -65,7 +65,7 @@ function containsCommonItem(arr1, arr2) {
   
 ```
 
-2. Reverse String
+# 2. Reverse String
 
 ```javascript
 
