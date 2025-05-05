@@ -1,4 +1,4 @@
-# ReturnFirstRecurringCharacter
+# 1. ReturnFirstRecurringCharacter
 
 ```javascript
 function firstRecurringCharacter(arr) {
