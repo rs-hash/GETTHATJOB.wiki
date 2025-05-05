@@ -300,4 +300,32 @@ const rotate = (nums, k) => {
 };
 
 ```
+# 9. Longest word
 
+Have the function LongestWord(sen) take the sen parameter being passed and return the longest word in the string. If there are two or more words that are the same length, return the first word from the string with that length. Ignore punctuation and assume sen will not be empty. Words may also contain numbers, for example "Hello world123 567"
+
+```javascript
+function LongestWord(sen) {
+  // Remove punctuation using regex, keep letters and numbers
+  const words = sen.match(/\b\w+\b/g);
+
+  let longest = "";
+  
+  for (let word of words) {
+    if (word.length > longest.length) {
+      longest = word;
+    }
+  }
+
+  return longest;
+}
+
+
+
+
+/ ... /g | Regular expression with the global flag (g), meaning it will return all matches in the string, not just the first.
+\b | Word boundary: Matches the position between a word character ([a-zA-Z0-9_]) and a non-word character (like a space or punctuation). It does not consume any characters; it just ensures the match starts or ends at a word boundary.
+\w+ | Matches one or more word characters. Equivalent to [a-zA-Z0-9_]. This is what matches the actual word content.
+\b | Another word boundary, making sure the match ends cleanly at the end of a word.
+
+```
