@@ -1,10 +1,10 @@
 ## DSA
 1. [Big-O](https://github.com/rs-hash/GETTHATJOB/wiki/Big-O)
 1. [Arrays](https://github.com/rs-hash/GETTHATJOB/wiki/Arrays)
+1. Hash table
 1. Linked List
 1. Stack
 1. Queue
-1. Hash table
 1. Tree
 1. Graph
 1. Sorting
