@@ -1,0 +1,139 @@
+# This ultimate list of placement resources includes: 
+
+* ►Golden Coding Interview Rules - https://lnkd.in/eGf5sYSU
+
+* ► Good MAANG Company Alternatives - https://lnkd.in/e59Z37Mi
+
+* ►Best Leetcode Problems and Guides (20+ Links) https://lnkd.in/eZP7bwFS
+
+* ►40 Essential Coding Patterns https://lnkd.in/e7r3YsJp
+
+* ►Best DSA Problem Patterns For Past Problem Solving https://lnkd.in/eKbqZkqN
+
+* ►DP Problems Cheatsheet https://lnkd.in/e6NssMmA
+
+* ►System Design Case Studies https://lnkd.in/enkWEPs7
+
+* ►Array Problems Insights For Faster Problem Solving https://lnkd.in/ej_-upyG
+
+* ►Basic Fundamentals Cheatsheet For SWEs https://lnkd.in/eueRtBvt
+
+* ►Git Commands Cheatsheet https://lnkd.in/eEzRdDMs
+
+
+
+# • Amazing Technical Blogs
+
+* ► System Design Newsletter https://lnkd.in/ePa9WCGx
+* ►High Scalability https://lnkd.in/eQ4eDw4E
+* ►System Design Primer https://lnkd.in/ebVF3DSs
+* ►System Design Course https://lnkd.in/eb5W4vXb
+* ►Engineering at Meta https://lnkd.in/e8tiSkEv
+* ►AWS Architecture Blog https://lnkd.in/eEchKJif
+* ►All Things Distributed https://lnkd.in/emXaQDaS
+* ►The Netflix Tech Blog https://lnkd.in/efPuR39b
+* ►LinkedIn Engineering Blog https://lnkd.in/ehaePQth
+* ►Uber Engineering Blog https://eng.uber.com/
+* ►Engineering at Quora https://lnkd.in/em-WkhJd
+* ►Pinterest Engineering https://lnkd.in/esBTntjq
+* ►Lyft Engineering Blog https://eng.lyft.com/
+* ►Twitter Engineering Blog https://lnkd.in/evMFNhEs
+* ►Dropbox Engineering Blog https://dropbox.tech/
+* ►Spotify Engineering https://lnkd.in/eJerVRQM
+* ►Github Engineering https://lnkd.in/eCADWt8x
+* ►Instagram Engineering https://lnkd.in/e7Gag8m5
+* ►Canva Engineering Blog https://canvatechblog.com/
+* ►Etsy Engineering https://lnkd.in/eddzzKRt
+* ►[Booking.com](http://booking.com/) Tech Blog https://blog.booking.com/
+* ►Expedia Technology https://lnkd.in/ehjuBE5J
+* ►The Airbnb Tech Blog https://lnkd.in/emGrJbGM
+* ►Stripe Engineering Blog https://lnkd.in/em6Svgyx
+* ►Ebay Tech Blog https://tech.ebayinc.com/
+* ►Flickr's Tech Blog https://code.flickr.net/
+
+# • System Design Fundamentals
+
+1. Scalability: https://lnkd.in/gpge_z76
+2. Latency vs Throughput: https://lnkd.in/g_amhAtN
+3. CAP Theorem: https://lnkd.in/g3hmVamx
+4. ACID Transactions: https://lnkd.in/gMe2JqaF
+5. Rate Limiting: https://lnkd.in/gWsTDR3m
+6. API Design: https://lnkd.in/ghYzrr8q
+7. Strong vs Eventual Consistency: https://lnkd.in/gJ-uXQXZ
+8. Distributed Tracing: https://lnkd.in/d6r5RdXG
+9. Synchronous vs. asynchronous communications: https://lnkd.in/gC3F2nvr
+10. Batch Processing vs Stream Processing: https://lnkd.in/g4_MzM4s
+11. Databases: https://lnkd.in/gti8gjpz
+12. Horizontal & Vertical Scaling: https://lnkd.in/gAH2e9du
+13. Caching: https://lnkd.in/gC9piQbJ
+14. Distributed Caching: https://lnkd.in/g7WKydNg
+15. Load Balancing: https://lnkd.in/gQaa8sXK
+16. SQL vs NoSQL: https://lnkd.in/g3WC_yxn
+17. Database Scaling: https://lnkd.in/gAXpSyWQ
+18. Data Replication: https://lnkd.in/gVAJxTpS
+19. Data Redundancy: https://lnkd.in/gNN7TF7n
+20. Database Sharding: https://lnkd.in/gMqqc6x9
+21. Database Index's: https://lnkd.in/gCeshYVt
+23. WebSocket: https://lnkd.in/g76Gv2KQ
+24. API Gateway: https://lnkd.in/gnsJGJaM
+25. Message Queues: https://lnkd.in/gTzY6uk8
+26. Event-Driven Arch. : https://lnkd.in/dp8CPvey
+27. Client-Server Arch.: https://lnkd.in/dAARQYzq
+28. Serverless Arch.: https://lnkd.in/gQNAXKkb
+29. Microservices Arch.: https://lnkd.in/gFXUrz_T
+
+
+# If you have a coding interview in 10 days and you’re revising, here’s a list of questions to get a headstart. 
+
+Covers almost all of the critical DSA concepts and questions:
+
+- https://lnkd.in/eaC5hfaa
+- https://lnkd.in/ehe5VFQV
+- https://lnkd.in/eMbrw8Yh
+- https://lnkd.in/eg2hEzD6
+- https://lnkd.in/ejY9ed3R
+- https://lnkd.in/eNP8geMw
+- https://lnkd.in/emY_RaxM
+- https://lnkd.in/ezSHZtkP
+- https://lnkd.in/eAkbPfjb
+- https://lnkd.in/ekAsN67R
+- https://lnkd.in/ecMuhNRJ
+- https://lnkd.in/eTs6dnYr
+- https://lnkd.in/efvkpvJ8
+- https://lnkd.in/ezh6Fv9J
+- https://lnkd.in/eH9TRvDa
+- https://lnkd.in/eqFsYNWq
+- https://lnkd.in/esPPaCR3
+- https://lnkd.in/eTkmSn3U
+- https://lnkd.in/eE8-JaeA
+- https://lnkd.in/eBGSbNYE
+- https://lnkd.in/eMj3jsbn
+- https://lnkd.in/eyHQGZKv
+- https://lnkd.in/eibujp7h
+- https://lnkd.in/e6kgR36n
+- https://lnkd.in/e8SrnqxQ
+- https://lnkd.in/eqCrQet7
+- https://lnkd.in/eSfxgqgz
+- https://lnkd.in/eMmfBeUq
+- https://lnkd.in/ecAkWpBm
+- https://lnkd.in/eW8p6v7c
+- https://lnkd.in/etdM6dnU
+- https://lnkd.in/eZyt94bt
+- https://lnkd.in/eurUPNth
+- https://lnkd.in/e6s5eXfj
+- https://lnkd.in/e7deX-a5
+- https://lnkd.in/em7ii5xg
+- https://lnkd.in/eh7_Syhi
+- https://lnkd.in/ezYSt2tm
+- https://lnkd.in/efS5nVPG
+- https://lnkd.in/eSJevkrt
+- https://lnkd.in/eQ7Kt-x7
+- https://lnkd.in/ek7CXVAW
+- https://lnkd.in/exbwhtV4
+- https://lnkd.in/eCENY7B7
+- https://lnkd.in/eXRF6huD
+- https://lnkd.in/eiKedG8D
+- https://lnkd.in/ep-iFw4f
+- https://lnkd.in/eKg_QSm3
+- https://lnkd.in/e32MME4r
+- https://lnkd.in/eQUatjPt
