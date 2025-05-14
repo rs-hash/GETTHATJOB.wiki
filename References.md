@@ -22,7 +22,8 @@
 
 * ►Git Commands Cheatsheet https://lnkd.in/eEzRdDMs
 
-
+# Tech
+* how-web-works -https://github.com/vasanthk/how-web-works
 
 # • Amazing Technical Blogs
 
