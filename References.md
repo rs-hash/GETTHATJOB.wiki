@@ -25,7 +25,10 @@
 # Tech
 * how-web-works -https://github.com/vasanthk/how-web-works
 * awesome-interview-questions-  https://github.com/DopplerHQ/awesome-interview-questions?tab=readme-ov-file#javascript
-* eetcode-company-wise-problems-2022- https://github.com/hxu296/leetcode-company-wise-problems-2022
+* JavaScript-Interview collection https://github.com/rohan-paul/Awesome-JavaScript-Interviews
+* interview-guide https://github.com/danieldelcore/mega-interview-guide?tab=readme-ov-file
+* leetcode-company-wise-problems-2022- https://github.com/hxu296/leetcode-company-wise-problems-2022
+
 
 # DSA Patterns
 1) https://lnkd.in/giASrwds
