@@ -32,6 +32,7 @@
 1. Next.js
 1. Angular
 ## System Design Architecture
+1.[System-design-QA](https://github.com/rs-hash/GETTHATJOB/wiki/System-design-QA)
 1. Client server architecture
 1. Web performance 
 1. CDN, caching
