@@ -10,7 +10,7 @@
 1. Sorting
 1. Searching
 1. Top repeated leetcode
-1. [DSA-Patterns](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-Patterns)
+1. [DSA-Patterns-concepts](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-Patterns)
 1. [References](https://github.com/rs-hash/GETTHATJOB/wiki/References)
 1. [BASIC-CONCEPTS](https://github.com/rs-hash/GETTHATJOB/wiki/BASIC-CONCEPTS)
 ## JS
