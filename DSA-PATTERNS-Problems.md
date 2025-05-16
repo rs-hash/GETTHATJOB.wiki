@@ -281,7 +281,7 @@ Use cases:
 ***
 
 
-26. [Divide and Conquer (Binary Search Trees / AVL Trees)](https://github.com/rs-hash/GETTHATJOB/wiki/Divide-and-Conquer-(Binary-Search-Trees---AVL-Trees))
+## 26. [Divide and Conquer (Binary Search Trees / AVL Trees)](https://github.com/rs-hash/GETTHATJOB/wiki/Divide-and-Conquer-(Binary-Search-Trees---AVL-Trees))
 
 A form of divide and conquer applied to balanced binary search trees (BSTs) or AVL trees, used to optimize searching, inserting, and deleting operations.
 
