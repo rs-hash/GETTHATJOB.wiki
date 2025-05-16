@@ -78,7 +78,7 @@ Use cases:
 * Detecting cycles in graphs.
 
 ***
-8. [Topological Sort (Graph-based)](https://github.com/rs-hash/GETTHATJOB/wiki/Topological-Sort-(Graph%E2%80%90based))
+## 8. [Topological Sort (Graph-based)](https://github.com/rs-hash/GETTHATJOB/wiki/Topological-Sort-(Graph%E2%80%90based))
 What it is:
 Topological sort is a linear ordering of vertices in a Directed Acyclic Graph (DAG), where for every directed edge 
 𝑢→𝑣 vertex 𝑢 comes before 𝑣in the ordering.
