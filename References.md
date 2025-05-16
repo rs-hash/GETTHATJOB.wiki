@@ -1,5 +1,6 @@
 # https://www.greatfrontend.com/interviews/get-started
 # https://bytebytego.com/exercises/coding-patterns
+# https://learnyard.com/practice/dsa
 # This ultimate list of placement resources includes: 
 
 * ►Golden Coding Interview Rules - https://lnkd.in/eGf5sYSU
