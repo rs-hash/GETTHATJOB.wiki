@@ -1,4 +1,4 @@
-## 1. Two Pointers Pattern
+## [Two-Pointers-Patterns](https://github.com/rs-hash/GETTHATJOB/wiki/Two-Pointers-Patterns)
 This technique involves using two pointers to traverse through the data structure (usually an array or string). The pointers can move towards each other or in the same direction at different speeds.
 
 **Use cases:**
@@ -10,7 +10,7 @@ This technique involves using two pointers to traverse through the data structur
 * Merging two sorted arrays.
 
 ***
-## 2. Fast and Slow Pointers (Tortoise and Hare)
+## 2. [Fast-and-Slow-Pointers-(Tortoise-and-Hare)](https://github.com/rs-hash/GETTHATJOB/wiki/Fast-and-Slow-Pointers-(Tortoise-and-Hare))
 
 A variation of the two pointers technique where one pointer moves faster (two steps) than the other (one step), often used to detect cycles or find the middle of a structure.
 
@@ -22,7 +22,7 @@ Use cases:
 
 
 ***
-## 3. Sliding Window Pattern
+## 3.[Sliding-Window-Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Sliding-Window-Pattern)
 
 The sliding window technique is used to handle subarray or substring problems. It involves using two pointers (left and right) to represent the current window and sliding the window across the array.
 
@@ -34,7 +34,7 @@ Use cases:
 
 
 ***
-## 4. Merge Intervals Pattern
+## 4.[Merge-Intervals-Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Merge-Intervals-Pattern)
 
 The merge intervals pattern involves working with intervals (start and end points). The goal is often to merge overlapping intervals or find gaps between intervals.
 
@@ -45,7 +45,7 @@ Use cases:
 * Checking for overlapping intervals.
 
 ***
-## 5. Binary Search Pattern
+## 5. [Binary-Search-Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Binary-Search-Pattern)
 
 Binary search is used to find an element in a sorted array or range. The core idea is to repeatedly divide the search space in half.
 
@@ -57,7 +57,7 @@ Use cases:
 
 
 ***
-## 6. Breadth-First Search (BFS) Pattern
+## 6. [Breadth first search pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Breadth%E2%80%90First-Search-(BFS)-Pattern)
 
 BFS is an algorithm used for searching or traversing a graph or tree. It explores all the nodes at the present depth level before moving on to nodes at the next depth level.
 
@@ -68,8 +68,7 @@ Use cases:
 * Solving problems involving levels or layers (e.g., distance from a source).
 
 ***
-## 7. Depth-First Search (DFS) Pattern
-
+## 7.[Depth‐First Search (DFS) Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Depth%E2%80%90First-Search-(DFS)-Pattern)
 DFS is used for searching or traversing a tree or graph by exploring as far down a branch as possible before backtracking.
 
 Use cases:
@@ -79,7 +78,7 @@ Use cases:
 * Detecting cycles in graphs.
 
 ***
-8. Topological Sort (Graph-based)
+8. [Topological Sort (Graph-based)](https://github.com/rs-hash/GETTHATJOB/wiki/Topological-Sort-(Graph%E2%80%90based))
 What it is:
 Topological sort is a linear ordering of vertices in a Directed Acyclic Graph (DAG), where for every directed edge 
 𝑢→𝑣 vertex 𝑢 comes before 𝑣in the ordering.
@@ -89,7 +88,7 @@ Use cases:
 * Solving problems related to dependencies (e.g., course scheduling).
 
 ***
-## 9. Union-Find (Disjoint Set Union)
+## 9. [Union-Find (Disjoint Set Union)](https://github.com/rs-hash/GETTHATJOB/wiki/Union%E2%80%90Find-(Disjoint-Set-Union))
 
 Union-Find is a data structure used to efficiently manage and merge disjoint sets. It supports two main operations: find (to find which set an element belongs to) and union (to merge two sets).
 
@@ -100,7 +99,7 @@ Use cases:
 * Detecting cycles in graphs
 
 ***
-## 10. Dynamic Programming (DP)
+## 10. [Dynamic Programming (DP)](https://github.com/rs-hash/GETTHATJOB/wiki/Dynamic-Programming-(DP))
 
 Dynamic programming is a technique for solving problems by breaking them down into simpler subproblems and storing the results of subproblems to avoid redundant computation.
 
@@ -111,7 +110,7 @@ Use cases:
 * Solving problems involving recurrence relations.
 
 ***
-## 11. Backtracking Pattern
+## 11. [Backtracking Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Backtracking-Pattern)
 
 Backtracking is an algorithmic approach for solving problems incrementally by trying partial solutions and abandoning (backtracking) them as soon as it’s determined they cannot lead to a valid solution.
 
@@ -122,8 +121,7 @@ Use cases:
 * Generating all possible permutations or combinations.
 
 ***
-## 12. Heap / Priority Queue Pattern
-
+## 12. [Heap / Priority Queue Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Heap---Priority-Queue-Pattern)
 A heap is a specialized tree-based data structure that satisfies the heap property. It’s typically used to implement priority queues, where the highest (or lowest) priority element can be accessed in constant time.
 
 Use cases:
@@ -133,7 +131,7 @@ Use cases:
 * Scheduling problems or problems involving prioritization
 
 ***
-## 13. Trie (Prefix Tree)
+## 13. [Trie (Prefix Tree)](https://github.com/rs-hash/GETTHATJOB/wiki/Trie-(Prefix-Tree))
 
 A trie is a tree-like data structure that stores strings or sequences, where each node represents a common prefix of strings.
 
@@ -144,7 +142,7 @@ Use cases:
 * Storing a large dictionary or set of strings.
 
 ***
-## 14. Segment Tree
+## 14. [Segment Tree](https://github.com/rs-hash/GETTHATJOB/wiki/Segment-Tree)
 
 A segment tree is a binary tree used to represent intervals or segments. It allows querying and updating of segments (range queries) efficiently.
 
@@ -153,7 +151,7 @@ Use cases:
 * Solving range query problems (e.g., sum or min/max queries on a range).
 
 ***
-## 15. Matrix Manipulation Pattern
+## 15. [Matrix Manipulation Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Matrix-Manipulation-Pattern)
 
 Matrix manipulation involves performing operations (like searching, updating, or rotating) on two-dimensional grids.
 
@@ -162,7 +160,7 @@ Use cases:
 * Solving problems related to 2D arrays (e.g., pathfinding, rotation, or searching).
 
 ***
-## 16. Greedy Algorithm Pattern
+## 16. [Greedy Algorithm Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Greedy-Algorithm-Pattern)
 
 Greedy algorithms make the optimal choice at each step with the hope of finding the global optimum. These algorithms work well when a problem has an optimal substructure and local optimums lead to the global optimum.
 
@@ -174,7 +172,7 @@ Use cases:
 
 ***
 
-## 17. Bit Manipulation Pattern
+## 17. [Bit Manipulation Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Bit-Manipulation-Pattern)
 
 Bit manipulation involves directly working with bits (0s and 1s) using bitwise operations (AND, OR, XOR, etc.). It is useful for efficiently solving problems involving numbers at the bit level.
 
@@ -186,7 +184,7 @@ Use cases:
 
 ***
 
-## 18. Divide and Conquer Pattern
+## 18.[ Divide and Conquer Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Divide-and-Conquer-Pattern)
 
 Divide and conquer involves breaking a problem down into smaller subproblems, solving them independently, and then combining the results. This is especially useful for recursive problems.
 
@@ -198,7 +196,7 @@ Use cases:
 
 ***
 
-## 19. Top K / Kth Largest Element Pattern
+## 19. [Top K / Kth Largest Element Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Top-K---Kth-Largest-Element-Pattern)
 
 The problem is focused on finding the Kth largest or Kth smallest element in a collection. It can be solved using various methods such as sorting, heaps, or quickselect algorithms.
 
@@ -210,7 +208,7 @@ Use cases:
 
 ***
 
-## 20. Matrix Traversal Pattern
+## 20. [Matrix Traversal Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Matrix-Traversal-Pattern)
 
 Matrix traversal is about iterating through 2D arrays and performing specific operations on each element.
 
@@ -223,7 +221,7 @@ Use cases:
 
 ***
 
-## 21. Binary Indexed Tree (Fenwick Tree)
+## 21. [Binary Indexed Tree (Fenwick Tree)](https://github.com/rs-hash/GETTHATJOB/wiki/Binary-Indexed-Tree-(Fenwick-Tree))
 
 The Binary Indexed Tree (BIT) is a data structure that allows efficient updates and queries on prefix sums, making it useful for problems involving range sums or cumulative frequency tables.
 
@@ -234,7 +232,7 @@ Use cases:
 ***
 
 
-## 22. Hash Map / Hashing Pattern
+## 22. [Hash Map / Hashing Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Hash-Map---Hashing-Pattern)
 
 Hash maps are used for efficient key-value mapping and searching. They allow fast lookups, inserts, and deletions based on keys.
 
@@ -247,7 +245,7 @@ Use cases:
 ***
 
 
-## 23. Recursion Pattern
+## 23. [Recursion Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Recursion-Pattern)
 
 Recursion is when a function calls itself to break down a problem into smaller subproblems. Recursive solutions are often elegant and intuitive, especially for tree or graph traversal problems.
 
@@ -260,7 +258,7 @@ Use cases:
 ***
 
 
-## 24. Matrix DP Pattern
+## 24. [Matrix DP Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Matrix-DP-Pattern)
 
 Dynamic Programming (DP) applied to problems involving matrices. These typically deal with finding paths, sums, or solutions to subproblems within a matrix or grid.
 
@@ -271,7 +269,7 @@ Use cases:
 ***
 
 
-## 25. Monotonic Stack Pattern
+## 25. [Monotonic Stack Pattern](https://github.com/rs-hash/GETTHATJOB/wiki/Monotonic-Stack-Pattern)
 
 A monotonic stack is a stack that maintains its elements in a monotonic order (increasing or decreasing). This technique is used to solve problems where maintaining order of elements helps optimize the solution.
 
@@ -283,7 +281,7 @@ Use cases:
 ***
 
 
-26. Divide and Conquer (Binary Search Trees / AVL Trees)
+26. [Divide and Conquer (Binary Search Trees / AVL Trees)](https://github.com/rs-hash/GETTHATJOB/wiki/Divide-and-Conquer-(Binary-Search-Trees---AVL-Trees))
 
 A form of divide and conquer applied to balanced binary search trees (BSTs) or AVL trees, used to optimize searching, inserting, and deleting operations.
 
