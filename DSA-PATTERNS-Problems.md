@@ -1,3 +1,5 @@
+[DSA-BASICS](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-BASICS)
+
 ## 1. [Two-Pointers-Patterns](https://github.com/rs-hash/GETTHATJOB/wiki/Two-Pointers-Patterns)
 This technique involves using two pointers to traverse through the data structure (usually an array or string). The pointers can move towards each other or in the same direction at different speeds.
 
