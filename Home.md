@@ -2,6 +2,8 @@
 1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
 1. [META QA](https://github.com/rs-hash/GETTHATJOB/wiki/META-Experience-QA)
 ## DSA
+1. [Time-complexity-and-space-complexity](https://github.com/rs-hash/GETTHATJOB/wiki/Time-complexity-and-space-complexity)
+1. [NEETCODE-150](https://github.com/rs-hash/GETTHATJOB/wiki/NEETCODE-150)
 1. [Big-O](https://github.com/rs-hash/GETTHATJOB/wiki/Big-O)
 1. [Arrays](https://github.com/rs-hash/GETTHATJOB/wiki/Arrays)
 1. [HashTable](https://github.com/rs-hash/GETTHATJOB/wiki/HashTable)
