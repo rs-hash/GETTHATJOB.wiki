@@ -18,6 +18,7 @@
 1. https://frontendlead.com/
 
 ## DSA
+1. https://neetcode.io/practice?tab=neetcode150
 1. https://seanprashad.com/leetcode-patterns/
 1. https://learnyard.com/practice/dsa
 1. https://blog.algomaster.io/t/system-design
