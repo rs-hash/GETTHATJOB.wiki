@@ -1,3 +1,7 @@
+## Preparation
+1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
+1. [META QA](https://github.com/rs-hash/GETTHATJOB/wiki/META-Experience-QA)
+2. ME
 ## DSA
 1. [Big-O](https://github.com/rs-hash/GETTHATJOB/wiki/Big-O)
 1. [Arrays](https://github.com/rs-hash/GETTHATJOB/wiki/Arrays)
