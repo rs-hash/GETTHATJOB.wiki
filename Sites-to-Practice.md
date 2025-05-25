@@ -1,11 +1,17 @@
 ## FRONTEND
+### CONCEPTS
+1. https://bigfrontend.dev/question
+1. https://www.frontendinterviewhandbook.com/
+1. https://javascript.info/
+1. https://github.com/h5bp/Front-end-Developer-Interview-Questions?tab=readme-ov-file
+
+### CODE
 1. https://frontendeval.com/
 1. https://bigfrontend.dev/
 1. https://www.greatfrontend.com/questions
 1. https://preparefrontend.com/home
-1. https://www.frontendinterviewhandbook.com/
-1. https://javascript.info/
-1. https://github.com/h5bp/Front-end-Developer-Interview-Questions?tab=readme-ov-file
+
+
 1. https://www.greatfrontend.com/questions
 1. https://frontendlead.com/
 
@@ -25,7 +31,7 @@
 1. https://www.greatfrontend.com/front-end-system-design-playbook?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook
 1. https://bigfrontend.dev/design?
 
-
+## YOUTUBE
 1. https://www.youtube.com/watch?v=qvyvysDV17w
 1. https://www.youtube.com/watch?v=3VH9FGGByfE
 1. https://www.youtube.com/@FrontEndEngineer/videos
