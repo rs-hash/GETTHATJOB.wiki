@@ -29,7 +29,7 @@
 ## GENERAL
 1. what are you looking for in your next role?
 
-JavaScript Coding Questions
+## JavaScript Coding Questions
 1. [3. implement Array.prototype.flat()](https://bigfrontend.dev/problem/implement-Array-prototype.flat)
 1. [6. implement basic debounce()](https://bigfrontend.dev/problem/implement-basic-debounce)
 1. [9. decode message](https://bigfrontend.dev/problem/decode-message)
@@ -51,11 +51,11 @@ JavaScript Coding Questions
 1. [125. implement classNames()](https://bigfrontend.dev/problem/implement-classnames)
 1. [83. create an interval](https://bigfrontend.dev/problem/create-an-interval)
 1. [161. toBe() or not.toBe()](https://bigfrontend.dev/problem/jest-assertion)
- Front-End System Design Question
+##  Front-End System Design Question
 1. [6. Design a Typeahead Widget](https://bigfrontend.dev/design/Design-a-Typeahead-Widget)
 1. [9. Design a Poll Widget](https://bigfrontend.dev/design/Design-a-Poll-Widget)
 1. [3. Design an Infinite Scroller](https://bigfrontend.dev/design/Designa-an-Infinite-Scroller)
- Front-End Interview Questions
+##  Front-End Interview Questions
 1. [5.`var` vs `let` vs `const`](https://bigfrontend.dev/question/var-vs-let-vs-const)
 1. [1. What are the time and space complexity for sorting algorithms](https://bigfrontend.dev/question/what-are-the-time-and-space-complexity-for-main-sorting-algorithms)
 1. [2. What is Prototypal Inheritance? How does it work?](https://bigfrontend.dev/question/what-is-prototypal-inheritance-how-does-it-work)
