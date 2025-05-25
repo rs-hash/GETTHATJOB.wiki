@@ -43,3 +43,26 @@ hasDuplicate(nums) {
 Time complexity: O(n)
 Space complexity: O(n)
 ```
+## 2. [valid-anagram](https://leetcode.com/problems/valid-anagram/description/) -[solutions/valid-anagram](https://neetcode.io/solutions/valid-anagram)
+```bash
+Example 1:
+
+Input: s = "anagram", t = "nagaram"
+
+Output: true
+
+Example 2:
+
+Input: s = "rat", t = "car"
+
+Output: false
+```
+
+### Recommended Time & Space Complexity
+```bash
+You should aim for a solution with O(n + m) time and O(1) space, where n is the length of the string s and m is the length of the string t.
+```
+
+```javascript
+
+```
