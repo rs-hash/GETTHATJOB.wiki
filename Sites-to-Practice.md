@@ -3,6 +3,8 @@
 1. https://bigfrontend.dev/question
 1. https://www.frontendinterviewhandbook.com/
 1. https://javascript.info/
+1. https://frontendmasters.com/learn/advanced/
+1. https://roadmap.sh/frontend
 1. https://github.com/h5bp/Front-end-Developer-Interview-Questions?tab=readme-ov-file
 
 ### CODE
