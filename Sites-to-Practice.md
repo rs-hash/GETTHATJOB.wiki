@@ -19,10 +19,11 @@
 
 ## DSA
 1. https://neetcode.io/practice?tab=neetcode150
+1. https://leetcode.com/problem-list/rabvlt31/
+1. https://algomaster.io/practice/dsa-patterns
 1. https://seanprashad.com/leetcode-patterns/
 1. https://learnyard.com/practice/dsa
 1. https://blog.algomaster.io/t/system-design
-1. https://algomaster.io/practice/dsa-patterns
 1. https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Meta
 
 
