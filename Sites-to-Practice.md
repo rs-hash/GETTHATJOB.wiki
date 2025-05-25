@@ -24,3 +24,5 @@ https://www.greatfrontend.com/questions
 https://www.greatfrontend.com/front-end-system-design-playbook?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook
 https://preparefrontend.com/home
 https://bigfrontend.dev/design?
+https://frontendlead.com/
+https://javascript.info/
