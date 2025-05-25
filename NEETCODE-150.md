@@ -66,3 +66,14 @@ You should aim for a solution with O(n + m) time and O(1) space, where n is the 
 ```javascript
 
 ```
+
+<details>
+  <summary>Click to expand</summary>
+
+  This is the hidden content that shows when the section is expanded.
+
+  - You can add lists
+  - Or even code blocks:
+
+  ```javascript
+  console.log("Hello, world!");
