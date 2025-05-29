@@ -34,6 +34,7 @@
 1. https://www.educative.io/courses/grokking-frontend-system-design-interview/what-is-frontend-system-design?openHLOPage=true
 1. https://www.greatfrontend.com/front-end-system-design-playbook?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook
 1. https://bigfrontend.dev/design?
+1. https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare
 
 ## YOUTUBE
 1. https://www.youtube.com/watch?v=qvyvysDV17w
