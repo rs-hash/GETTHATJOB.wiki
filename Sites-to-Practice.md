@@ -25,6 +25,8 @@
 1. https://learnyard.com/practice/dsa
 1. https://blog.algomaster.io/t/system-design
 1. https://github.com/liquidslr/leetcode-company-wise-problems/tree/main/Meta
+1. https://www.youtube.com/@hello_interview/videos
+1. https://www.youtube.com/watch?v=_vK53SnrUjk&list=PLlvnxKilk3aKju0kDq9-UbAgNk_bGCTde
 
 
 
