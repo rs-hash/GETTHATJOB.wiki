@@ -3,6 +3,7 @@
 1. [META QA](https://github.com/rs-hash/GETTHATJOB/wiki/META-Experience-QA)
 1. [FRONT-END-QA](https://github.com/rs-hash/GETTHATJOB/wiki/FRONT-END-QA)
 1. [Recruiter](https://github.com/rs-hash/GETTHATJOB/wiki/Recruiter-call)
+1. [CONCEPTS-NEED-TO-KNOW](https://github.com/rs-hash/GETTHATJOB/wiki/CONCEPTS-NEED-TO-KNOW)
 ## DSA
 1. [Time-complexity-and-space-complexity](https://github.com/rs-hash/GETTHATJOB/wiki/Time-complexity-and-space-complexity)
 1. [NEETCODE-150](https://github.com/rs-hash/GETTHATJOB/wiki/NEETCODE-150)
