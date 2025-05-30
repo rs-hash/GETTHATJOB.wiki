@@ -22,7 +22,7 @@
 1. [DSA PATTERN & PROBLEMS](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-PATTERNS-Problems)
 1. [DSA-Patterns-concepts](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-Patterns)
 1. [References](https://github.com/rs-hash/GETTHATJOB/wiki/References)
-1. [BASIC-CONCEPTS](https://github.com/rs-hash/GETTHATJOB/wiki/BASIC-CONCEPTS)
+
 ## JS
 1. Fundamentals
 1. Async
