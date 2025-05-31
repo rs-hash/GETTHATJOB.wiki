@@ -6,6 +6,7 @@
 1. [CONCEPTS-NEED-TO-KNOW](https://github.com/rs-hash/GETTHATJOB/wiki/CONCEPTS-NEED-TO-KNOW)
 1. [BASIC-CONCEPTS](https://github.com/rs-hash/GETTHATJOB/wiki/BASIC-CONCEPTS)
 ## DSA
+1. [DSA-CONCEPTS](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-CONCEPTS)
 1. [Time-complexity-and-space-complexity](https://github.com/rs-hash/GETTHATJOB/wiki/Time-complexity-and-space-complexity)
 1. [NEETCODE-150](https://github.com/rs-hash/GETTHATJOB/wiki/NEETCODE-150)
 1. [Big-O](https://github.com/rs-hash/GETTHATJOB/wiki/Big-O)
