@@ -1,1 +1,4 @@
-Behavioural
+## S - SITUATION
+## T - TASK
+## A - ACTION
+## R - RESULT
