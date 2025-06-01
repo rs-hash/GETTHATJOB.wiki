@@ -44,3 +44,18 @@
 ### What’s your most recent invention?
 ### Why Meta.
 ### How do you learn?
+
+## META QA
+1. What are some of the best things you’ve built?
+1. What are you most proud of?
+1. What could you have done better?
+1. What were some excellent collaborations you’ve had?
+1. Tell me about a time when you advocated for and pushed your own ideas forward despite opposition.
+1. How do you deal with conflict?
+1. How do you like to give and receive feedback?
+1. What kinds of technologies are you most excited about?
+
+## META BEHAVIORAL
+1. Why do you want to work for Meta?
+2. Tell me about a time you led your team or took extra responsibilities
+3. Tell me about a time when you had to work under pressure or a tight deadline.
