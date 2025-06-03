@@ -41,6 +41,17 @@ I have a tendency to fully complete a feature or task before seeking feedback. W
 1. What brought you to this company? what has been most challenging for you?
 1. What are some of the challenges you foresee in the next 6 months that someone in this position will be working on?
 1. what's your faviourite part about working here?
+
+## 6. push out interview
+
+I wanted to check how much flexibility there is in the interview timeline. I have some prior commitments, including a planned vacation in early July, and was hoping to see if it's possible to schedule the interview for the third or fourth week of July, or possibly sometime in the next two months.
+
+Of course, I completely understand if timelines are tight, and I want to make sure that asking for a later date doesn’t affect my candidacy. Please let me know what’s possible, and I’ll do my best to align accordingly.
+
+
+## 7.Salary
+Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensation to align accordingly. If you have a range in mind, I’d be happy to review and respond.
+
 ## others
 1. Walk through your resume
 1. Tell me about your current day-to-day as a developer
