@@ -41,7 +41,7 @@ I have a tendency to fully complete a feature or task before seeking feedback. W
 1. What brought you to this company? what has been most challenging for you?
 1. What are some of the challenges you foresee in the next 6 months that someone in this position will be working on?
 1. what's your faviourite part about working here?
-
+## others
 1. Walk through your resume
 1. Tell me about your current day-to-day as a developer
 1. Why meta
