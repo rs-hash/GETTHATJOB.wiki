@@ -22,17 +22,26 @@ What excites me about this role is the chance to work on systems that not only s
 ## 3. Common QA
 | Common Questions | Ameriprise| Oracle | Siemens |
 |----------|----------|----------|----------|
-| Challenges   | Data     | Data     |Data     |
-| Mistakes/Failures    | Data     | Data     |Data     |
-| Row 3    | Data     | Data     |Data     |
-| Row 3    | Data     | Data     |Data     |
-| Row 3    | Data     | Data     |Data     |
+| Challenges   | * Akamai Bandwidth exceeded the max limit of 50TB in month of October <br>* came up with a short term and long term plan to immediately fix * It seems thevendor.js alone consumed 3.5to 4TB a month <br> * optimized images, fonts<br> * There was a sudden spike in the bandwidth consumption from 8TB to 15B almost 90%. <br> * I created a file size and bandwidth analysis from June to August when spike happened and noticed that vendor.css file size increase was 0% but bandwidth increased to 500%. <br> * Removed redundant styles from header footer and added a common style <br> * Optimized imports / import cost <br> * corejs - useBuiltins usage addsto the top of each import of polyfillssfor features used in the file ( only includes polyfills which actually it uses<br> * Updated webpack <br> * Removed jquery dependency <br> * lodash, moment <br> * maxEntryPointSize, maxAssetSize <br> Even 1 KB increase would contribute to 2GB additional bandwidth cost since it's for 2 million users, even a small contribution woldd have significant impact when scaled to large volume| Data     |Data     |
+| Mistakes/Failures    | I learned that involving QA and stakeholders earlier could have reduced rework.| Data     |Data     |
+| Enjoyed   | I loved seeing real user metrics improve after performance enhancements, especially on high-traffic pages. Working with tools like Lighthouse and CrUX gave me tangible feedback on my work. Mentoring teammates and leading initiatives gave me a strong sense of ownership and impact.    | Data     |Data     |
+| Leadership   | Led frontend strategy for high-impact features and guided the team through major upgrades. Mentored junior devs, emphasizing clean code and long-term maintainability. Took ownership of cross-functional collaboration, ensuring alignment between design, dev, and product.| Data     |Data     |
+| Conflicts    | Designers proposed showing error messages on clicking a visually disabled button. I opposed it, highlighting that it's misleading and violates accessibility principles (WCAG).We resolved it by collaboratively designing an alternative that preserved clarity and compliance.     | Data     |Data     |
+| What you'd do differently   | Involve stakeholders earlier to avoid misalignment on performance trade-offs.Automate performance regression testing as part of CI/CD.Invest more time in documentation to make onboarding and handoffs smoother.     | Data     |Data     |
 ## 3. Why Meta
 > I’m thrilled to work with a company whose products touch billions of people every day — whether it’s Facebook, WhatsApp, or Instagram. The scale and impact are incredible, and being part of something that shapes how the world connects is really exciting to me.
 
 > When I explored Meta’s company values on the careers portal, I saw a strong alignment — especially with “Focus on long-term impact.” That really resonated with me because I believe in building systems that are sustainable, scalable, and performance-driven, not just quick fixes.
 
 > I’m also drawn to the culture of moving fast, taking ownership, and staying bold. It’s the kind of environment where engineers are empowered to solve real problems and grow quickly — and that’s exactly the kind of team I want to be a part of.
+## 4. Weakness
+I have a tendency to fully complete a feature or task before seeking feedback. While this helps me stay focused and deliver quickly, I’ve learned that getting earlier input — even on partial work — leads to better alignment and less rework. I’m now building more iteratively and looping in stakeholders earlier to improve collaboration and outcomes.
+## 5. Questions to recruiter
+1. whats the typical work week like here?
+1. What brought you to this company? what has been most challenging for you?
+1. What are some of the challenges you foresee in the next 6 months that someone in this position will be working on?
+1. what's your faviourite part about working here?
+
 1. Walk through your resume
 1. Tell me about your current day-to-day as a developer
 1. Why meta
