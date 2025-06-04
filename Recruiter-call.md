@@ -20,7 +20,7 @@ What excites me about this role is the chance to work on systems that not only s
 1. Meta, metamates, me
 
 ## 3. Akamai
-Recently there was a Akamai Bandwidth spike in Ameriprise public site and I led the initiative to improve the same. I identified the rootcause and came up with short term and long term plan. Just for short term, I optimized the assets like images and fonts, for long term I created a workflow for the team to enable bundle size monitoring which notifies whenever it exceeds the threshold value
+Recently there was a Akamai Bandwidth spike in Ameriprise public site and I led the initiative to improve the same. I identified the rootcause and came up with short term and long term plan. Just for short term, I optimized the assets like images and fonts, improved the import cost, for long term I created a workflow for the team to enable bundle size monitoring which notifies whenever it exceeds the threshold value
 ## 3. Common QA
 | Common Questions | Ameriprise| Oracle | Siemens |
 |----------|----------|----------|----------|
