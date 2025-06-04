@@ -100,8 +100,14 @@ Recently, I led a major initiative to revamp our product's onboarding experience
 ## 16. if I’d mentored, influenced across multiple teams, tools vs architecture day to day
 ## 17. Long term career goals
 Long term, I want to grow into a staff or principal engineering role where I can influence architecture across multiple teams and mentor other engineers at scale. I’m also passionate about creating inclusive products and contributing to internal tooling or design systems that improve engineering velocity and consistency. I see Meta as a place where I can do that — contribute meaningfully while continuing to learn and grow
+## 18. what resources did you use to learn latest front end, how do you keep yourself updated
+"I stay up to date through a mix of hands-on experimentation and curated learning. For day-to-day updates, I follow freecodecamp, fireship, JSmaster, web.dev, key newsletters like [Frontend Focus](https://frontendfoc.us/), [JavaScript Weekly](https://javascriptweekly.com/), and [CSS-Tricks](https://css-tricks.com/) (now part of DigitalOcean). I also regularly check updates from the React and MDN blogs, and I watch relevant talks from conferences like React Conf and Chrome Dev Summit."
 
-## 18. Discuss projects
+"For deeper dives, I use platforms like Frontend Masters, Egghead, and YouTube channels like Fireship and Theo Browne’s tech commentary. I also stay active on GitHub and Twitter/X to follow trending libraries and patterns. Lately, I’ve been hands-on exploring server components, React 19 changes, and tooling improvements with Vite and Turbopack."
+
+"But honestly, the most valuable learning comes from building side projects and contributing to internal design systems or tooling. That forces me to explore new specs like CSS Subgrid, container queries, or accessibility practices in real-world contexts."
+ 
+## Discuss projects
 
 ## others
 1. Walk through your resume
