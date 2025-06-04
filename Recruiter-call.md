@@ -1,12 +1,14 @@
 ## 1. Tell me about yourself 
 
-I'm a senior front end Engineer, I have been working for the last 8 years in web development and I specialize in developing front end applications using Javascript, Typescript, HTML, CSS and in frameworks like React, Next.js, Angular and others.
+I'm a senior front end Engineer, I have been working for the last 8 years in web development
+My journey in software development began with a bachelor's degree in Computer Science, which laid a solid foundation in programming and problem-solving skills.
+and I specialize in developing front end applications using Javascript, Typescript, HTML, CSS and in frameworks like React, Next.js, Angular and others.
 
 Currently I'm working as a senior consultant for Ameriprise Financial on the ameriprise public site where I primarily work in React, I've developed reusable react components, worked on performance optimization, I led bandwidth optimization initiatives for Akamai, introduced Strict content security policy enforcement and addressed the issues, I always make sure the site is accessible and meets the accessibility standards. Also, followed test driven development, wrote unit tests and had code coverage above 80%.      
 
 Prior to that, I've worked for Oracle, Siemens, IBM where I led a project to revamp a legacy UI improving the design and user experience, which improved user engagement,  Also I did performance enhancements, reducing page load times over 20% through techniques like lazy loading, caching, minification. I've Integrated Progressive Web App features to enable offline access,  I've also mentored junior developers. Then at oracle, I've conducted project release security reviews for Oracle JET, I've been a SPOC for JET Security.
 
-Honestly, I'm really looking forward to this conversation. It's been a long-time goal of mine to contribute at a place like Meta — the opportunity to build products at this scale, while tackling complex challenges around performance and privacy, is something I deeply value.
+actually I was looking forward to this conversation. It's been a long-time goal of mine to contribute at a place like Meta — the opportunity to build products at this scale, while tackling complex challenges around performance and privacy, is something I deeply value.
 
 What excites me about this role is the chance to work on systems that not only scale globally but also shape how people connect, share, and create. It’s meaningful work, and I’m really motivated by the kind of impact that comes with it.
 
