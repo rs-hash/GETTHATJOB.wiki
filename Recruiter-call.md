@@ -38,6 +38,8 @@ What excites me about this role is the chance to work on systems that not only s
 
 When I explored Meta’s company values on the careers portal, I saw a strong alignment — especially with “Focus on long-term impact.” That really resonated with me because I believe in building systems that are sustainable, scalable, and performance-driven, not just quick fixes.
 
+ I’m also drawn to the culture of moving fast, taking ownership, and staying bold. It’s the kind of environment where engineers are empowered to solve real problems and grow quickly — and that’s exactly the kind of team I want to be a part of.
+
 > I’m thrilled to work with a company whose products touch billions of people every day — whether it’s Facebook, WhatsApp, or Instagram. The scale and impact are incredible, and being part of something that shapes how the world connects is really exciting to me.
 
 
