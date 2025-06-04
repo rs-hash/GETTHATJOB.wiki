@@ -49,8 +49,9 @@ I have a tendency to fully complete a feature or task before seeking feedback. W
 ## 5. Questions to recruiter
 1. whats the typical work week like here?
 1. What brought you to this company? what has been most challenging for you?
-1. What are some of the challenges you foresee in the next 6 months that someone in this position will be working on?
-1. what's your faviourite part about working here?
+1. What are some of the challenges that someone would face at this role?
+1. what's your favourite part about working here?
+
 ## Ameriprise
 Working for Ameriprise.com - site is accessed by individuals, corporate and third party. 
 Applocation is internally hosted on IBM infrastructure and the CDN is handled by Akamai. This is dependent on the platform Bloomreach and i shosted in  AWS East data center
