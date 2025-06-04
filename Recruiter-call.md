@@ -21,6 +21,15 @@ What excites me about this role is the chance to work on systems that not only s
 
 ## 3. Akamai
 Recently there was a Akamai Bandwidth spike in Ameriprise public site and I led the initiative to improve the same. I identified the rootcause and came up with short term and long term plan. Just for short term, I optimized the assets like images and fonts, improved the import cost, for long term I created a workflow for the team to enable bundle size monitoring which notifies whenever it exceeds the threshold value
+
+**Situation**: While working as a software engineer at Ameriprise, we encountered a sudden bandwidth spike on the public-facing site, specifically through Akamai.
+
+**Task**: I was tasked with leading the initiative to investigate and resolve the issue, with a focus on both immediate performance stabilization and long-term prevention.
+
+**Action**: I conducted a thorough analysis and identified the root cause of the bandwidth spike. In the short term, I optimized assets such as images and fonts and reduced the import cost to quickly mitigate the issue. For the long term, I designed and implemented a workflow for the team that monitors bundle sizes and sends alerts whenever they exceed a defined threshold.
+
+**Result**: These efforts led to a significant reduction in bandwidth usage and established a proactive monitoring system, ensuring sustained performance improvements and reduced risk of future spikes.
+
 ## 3. Common QA
 | Common Questions | Ameriprise| Oracle | Siemens |
 |----------|----------|----------|----------|
