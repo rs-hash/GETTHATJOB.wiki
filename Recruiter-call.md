@@ -64,16 +64,43 @@ Of course, I completely understand if timelines are tight, and I want to make su
 
 ## 7.Salary
 Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensation to align accordingly. If you have a range in mind, I’d be happy to review and respond.
-## 8. How would you positively contribute to meta
+
+## 8. How would you positively contribute to meta?
+With 8 years of experience building and scaling high-performance frontend applications, I bring a strong product mindset, deep React expertise, and a user-first approach. I can contribute to Meta by improving UI performance, accessibility, and maintainability at scale. I also prioritize cross-functional collaboration and have consistently helped bridge communication between engineering, product, and design — which I know is key at Meta. I thrive in high-impact environments, and I’m excited to bring that energy to teams solving for billions of users
+
 ## 9. why would you want to leave your current company?
+I've had a great experience at my current company — I’ve grown technically and led several successful frontend initiatives. But I’m now looking for a bigger challenge, where I can work on products with a global scale and impact. Meta’s engineering culture, emphasis on innovation, and focus on performance and design excellence really align with the kind of environment I want to be part of
+
 ## 10. What are your strengths
+1. UI/UX Sensitivity: I have a strong eye for usability and detail, which helps me catch design inconsistencies early and contribute to better user experiences.
+
+1. Scalability: I specialize in writing performant, scalable frontend code that is easy to maintain and extend.
+
+1. Collaboration: I’ve led cross-team initiatives and mentored junior developers, contributing to stronger teams.
+
+1. Adaptability: I’ve worked in both fast-moving startups and structured enterprise environments — I adapt quickly while staying productive.
+
 ## 11. why are you fit for this role - my top skills ( in my role here - in did X Y Z which resulted in
+
+I'm a fit because I have a strong track record of solving complex frontend problems at scale. For example, in my current role, I led the migration of our core product from AngularJS to React. I architected a modular component system that reduced code duplication by 30%, and improved load time by 40%. I also introduced a design token system in collaboration with Design Systems, which made our UI more consistent and accessible. That experience directly aligns with the kind of frontend engineering Meta values — shipping fast while maintaining high code and UX standards
+
 ## 12. What's your visa status
+currenttly on H1B, I would require H1B transfer
 ## 13. Llama - AI models
+LLaMA (Large Language Model Meta AI) is Meta’s open-weight LLM series designed to be more efficient and accessible than some larger models. I know Meta released LLaMA 2 with a focus on responsible open access and performance in downstream tasks. LLaMA 3 was recently released as well, with major improvements in reasoning and multilingual capabilities. While I don’t work in AI directly, I’m fascinated by how these models are being integrated into consumer-facing products — and how frontend engineers like me can help build intuitive UIs for interacting with AI in real-time.
+
 ## 14. You said you have experience at this job, tells us more about what your role was and what responsibilities you have
+I’m currently a Senior Frontend Engineer working in the [e.g., e-commerce or SaaS] domain. I lead frontend architecture, contribute to technical design documents, mentor junior engineers, and work closely with backend and product teams. I focus on building performant, accessible, and reusable UI components. I’ve owned multiple high-impact features end-to-end — from technical scoping to post-release monitoring
+
 ## 15. something I worked on recently that I was proud of
+Recently, I led a major initiative to revamp our product's onboarding experience. The previous flow had high drop-off rates and wasn't mobile-friendly. I collaborated closely with product, design, and data teams to redesign the experience, implemented it using React with a focus on performance and accessibility, and introduced lazy loading and form state persistence for a smoother experience."
+
+"We A/B tested the rollout, and the new onboarding flow improved completion rates by 28% and reduced time to first action by over 40%. It was a great example of how frontend engineering, when aligned tightly with product goals, can have a real impact on user experience and business metrics. I also mentored a junior dev during the project, which was a proud moment for me in terms of leadership.
+
 ## 16. if I’d mentored, influenced across multiple teams, tools vs architecture day to day
 ## 17. Long term career goals
+Long term, I want to grow into a staff or principal engineering role where I can influence architecture across multiple teams and mentor other engineers at scale. I’m also passionate about creating inclusive products and contributing to internal tooling or design systems that improve engineering velocity and consistency. I see Meta as a place where I can do that — contribute meaningfully while continuing to learn and grow
+
 ## 18. Discuss projects
 
 ## others
