@@ -34,17 +34,13 @@ When I explored Meta’s company values on the careers portal, I saw a strong al
 
 
 > I’m also drawn to the culture of moving fast, taking ownership, and staying bold. It’s the kind of environment where engineers are empowered to solve real problems and grow quickly — and that’s exactly the kind of team I want to be a part of.
-## 4. Weakness
-I have a tendency to fully complete a feature or task before seeking feedback. While this helps me stay focused and deliver quickly, I’ve learned that getting earlier input — even on partial work — leads to better alignment and less rework. I’m now building more iteratively and looping in stakeholders earlier to improve collaboration and outcomes.
+
 ## 5. Questions to recruiter
 1. whats the typical work week like here?
 1. What brought you to this company? what has been most challenging for you?
 1. What are some of the challenges that someone would face at this role?
 1. what's your favourite part about working here?
 
-## Ameriprise
-Working for Ameriprise.com - site is accessed by individuals, corporate and third party. 
-Applocation is internally hosted on IBM infrastructure and the CDN is handled by Akamai. This is dependent on the platform Bloomreach and i shosted in  AWS East data center
 ## 6. push out interview
 
 I wanted to check how much flexibility there is in the interview timeline. I have some prior commitments, including a planned vacation in early July, and was hoping to see if it's possible to schedule the interview for the third or fourth week of July, or possibly sometime in the next two months.
@@ -54,6 +50,19 @@ Of course, I completely understand if timelines are tight, and I want to make su
 
 ## 7.Salary
 Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensation to align accordingly. If you have a range in mind, I’d be happy to review and respond.
+
+## 12. What's your visa status
+currenttly on H1B, I would require H1B transfer
+
+## 4. Weakness
+I have a tendency to fully complete a feature or task before seeking feedback. While this helps me stay focused and deliver quickly, I’ve learned that getting earlier input — even on partial work — leads to better alignment and less rework. I’m now building more iteratively and looping in stakeholders earlier to improve collaboration and outcomes.
+
+## Ameriprise
+Working for Ameriprise.com - site is accessed by individuals, corporate and third party. 
+Applocation is internally hosted on IBM infrastructure and the CDN is handled by Akamai. This is dependent on the platform Bloomreach and i shosted in  AWS East data center
+
+
+
 
 ## 8. How would you positively contribute to meta?
 With 8 years of experience building and scaling high-performance frontend applications, I bring a strong product mindset, deep React expertise, and a user-first approach. I can contribute to Meta by improving UI performance, accessibility, and maintainability at scale. I also prioritize cross-functional collaboration and have consistently helped bridge communication between engineering, product, and design — which I know is key at Meta. I thrive in high-impact environments, and I’m excited to bring that energy to teams solving for billions of users
@@ -74,8 +83,7 @@ I've had a great experience at my current company — I’ve grown technically a
 
 I'm a fit because I have a strong track record of solving complex frontend problems at scale. For example, in my current role, I led the migration of our core product from AngularJS to React. I architected a modular component system that reduced code duplication by 30%, and improved load time by 40%. I also introduced a design token system in collaboration with Design Systems, which made our UI more consistent and accessible. That experience directly aligns with the kind of frontend engineering Meta values — shipping fast while maintaining high code and UX standards
 
-## 12. What's your visa status
-currenttly on H1B, I would require H1B transfer
+
 ## 13. Llama - AI models
 LLaMA (Large Language Model Meta AI) is Meta’s open-weight LLM series designed to be more efficient and accessible than some larger models. I know Meta released LLaMA 2 with a focus on responsible open access and performance in downstream tasks. LLaMA 3 was recently released as well, with major improvements in reasoning and multilingual capabilities. While I don’t work in AI directly, I’m fascinated by how these models are being integrated into consumer-facing products — and how frontend engineers like me can help build intuitive UIs for interacting with AI in real-time.
 
