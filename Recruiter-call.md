@@ -53,7 +53,17 @@ Of course, I completely understand if timelines are tight, and I want to make su
 
 ## 7.Salary
 Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensation to align accordingly. If you have a range in mind, I’d be happy to review and respond.
-
+## 8. How would you positively contribute to meta
+## 9. why would you want to leave your current company?
+## 10. What are your strengths
+## 11. why are you fit for this role - my top skills ( in my role here - in did X Y Z which resulted in
+## 12. What's your visa status
+## 13. Llama - AI models
+## 14. You said you have experience at this job, tells us more about what your role was and what responsibilities you have
+## 15. something I worked on recently that I was proud of
+## 16. if I’d mentored, influenced across multiple teams, tools vs architecture day to day
+## 17. Long term career goals
+## 18. Discuss projects
 ## others
 1. Walk through your resume
 1. Tell me about your current day-to-day as a developer
