@@ -128,3 +128,41 @@ Passed internal and external audits (including Fortify, companion audits) with n
 Improved developer security awareness and created a repeatable audit process for future releases using JAF and CSP evaluation tools.
 
 Reinforced Oracle’s reputation for delivering secure and enterprise-grade tooling in their front-end offerings.
+
+## ROLES & RESPONSIBILITIES
+###  1. Performance Optimization & Monitoring
+Spearheaded bandwidth optimization initiatives, leading to significant reductions in JavaScript bundle sizes (e.g., 42.8% reduction in vendor.js).
+
+Continuously monitored and enhanced frontend performance using tools like Lighthouse, WebPageTest, Webpack Bundle Analyzer, CrUX Dashboard, and RUM (Real User Monitoring) tools.
+
+Proactively improved Core Web Vitals (LCP, CLS, FID/INP) by implementing strategies such as lazy loading, code splitting, asset compression, and performance profiling.
+
+### 🔹 2. Build Tools & Architecture Upgrades
+Led the upgrade from Webpack 4 to Webpack 5, enabling better tree-shaking, improved caching, faster builds, and reduced bundle sizes across the board.
+
+Defined and enforced modern build optimizations using advanced bundling strategies and performance budgets.
+
+### 🔹 3. Component Design & System Development
+Designed and developed next-gen, scalable, and responsive components for large-scale projects (e.g., Ameriprise public site revamp), directly contributing to a 10% increase in user engagement.
+
+Built and owned critical UI modules, such as financial calculators, advisor tools, and content-driven pages, ensuring maintainability, accessibility, and cross-browser compatibility.
+
+### 🔹 4. Site Reliability & Deployment
+Took end-to-end ownership of production deployment pipelines using Jenkins, ensuring reliable and timely delivery of frontend updates.
+
+Collaborated closely with DevOps, QA, and backend teams to integrate CI/CD best practices and streamline releases.
+
+### 🔹 5. Security & Compliance
+Implemented strict Content Security Policy (CSP) directives to harden application security and resolve compliance issues during audits.
+
+Worked closely with security teams to perform vulnerability scans and address issues related to third-party packages and runtime behavior.
+
+### 🔹 6. Data-Driven Engineering & User Impact
+Used real-world usage metrics to guide optimizations for scale — e.g., reducing bandwidth consumption for 2M+ users, saving several gigabytes of data monthly.
+
+Designed pages and experiences that positively impacted KPIs such as page load time, engagement rate, and bounce rate.
+
+### 🔹 7. Technical Leadership & Mentorship
+Led cross-functional initiatives and collaborated with design, backend, and analytics teams to drive product features from idea to production.
+
+Provided guidance on frontend architecture, code quality, and best practices to junior developers and peers.
