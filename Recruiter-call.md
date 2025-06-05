@@ -55,14 +55,12 @@ Based on my experience as a Senior Frontend Engineer and market standards, I’d
 
 ## 12. What's your visa status
 currenttly on H1B, I would require H1B transfer
+## LLAMA
+I've been really fascinated by the developments around LLaMA models, especially since Meta made them more accessible for research and commercial experimentation. While I haven't directly implemented LLaMA in production yet, I’ve spent time understanding how it fits into the modern LLM landscape.
 
-## 4. Weakness
-I have a tendency to fully complete a feature or task before seeking feedback. While this helps me stay focused and deliver quickly, I’ve learned that getting earlier input — even on partial work — leads to better alignment and less rework. I’m now building more iteratively and looping in stakeholders earlier to improve collaboration and outcomes.
+I’ve explored the concepts around MCP servers (Model Context Protocol), which enable a consistent interface for large models like LLaMA to be integrated across different apps and tools. I’m also familiar with tools like Ollama for running LLaMA locally, and how you might connect it to a frontend like Next.js via API routes or streaming mechanisms.
 
-## Ameriprise
-Working for Ameriprise.com - site is accessed by individuals, corporate and third party. 
-Applocation is internally hosted on IBM infrastructure and the CDN is handled by Akamai. This is dependent on the platform Bloomreach and i shosted in  AWS East data center
-
+At a high level, I understand how you’d structure a full-stack setup: hosting LLaMA behind a local or remote inference endpoint, using Next.js API routes as a proxy, and building a lightweight UI for interaction. I’m eager to translate this understanding into hands-on work — it's something I’m planning to explore more deeply in upcoming projects.
 
 
 
@@ -74,6 +72,15 @@ I've had a great experience at my current company — I’ve grown technically a
 
 ## 10. What are your strengths
 1. UI/UX Sensitivity: I have a strong eye for usability and detail, which helps me catch design inconsistencies early and contribute to better user experiences.
+
+## 4. Weakness
+I have a tendency to fully complete a feature or task before seeking feedback. While this helps me stay focused and deliver quickly, I’ve learned that getting earlier input — even on partial work — leads to better alignment and less rework. I’m now building more iteratively and looping in stakeholders earlier to improve collaboration and outcomes.
+
+## Ameriprise
+Working for Ameriprise.com - site is accessed by individuals, corporate and third party. 
+Applocation is internally hosted on IBM infrastructure and the CDN is handled by Akamai. This is dependent on the platform Bloomreach and i shosted in  AWS East data center
+
+
 
 1. Scalability: I specialize in writing performant, scalable frontend code that is easy to maintain and extend.
 
