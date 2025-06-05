@@ -1,4 +1,7 @@
 Hi, this is Ramya, speaking. Thank you for calling! How are you today?
+
+Thank you so much for your time, [Recruiter’s Name]. I really appreciate the information you’ve shared — this role sounds exciting, and I’m looking forward to the next steps.
+
 ## 1. Tell me about yourself 
 
 I'm a senior front end Engineer, I have been working for the last 8 years in web development
