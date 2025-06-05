@@ -38,6 +38,9 @@ When I explored Meta’s company values on the careers portal, I saw a strong al
 > I’m also drawn to the culture of moving fast, taking ownership, and staying bold. It’s the kind of environment where engineers are empowered to solve real problems and grow quickly — and that’s exactly the kind of team I want to be a part of.
 
 ## 5. Questions to recruiter
+
+Yes, thank you — I do have a few questions. I’d love to learn more about the team culture and expectations, as well as how success is measured in this role.
+
 1. whats the typical work week like here?
 1. What brought you to this company? what has been most challenging for you?
 1. What are some of the challenges that someone would face at this role?
