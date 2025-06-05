@@ -51,12 +51,16 @@ Yes, thank you — I do have a few questions. I’d love to learn more about the
 1. what's your favourite part about working here?
 1. Can you tell me about the opportunities for career advancement here?
 
+
+
 ## 6. push out interview
 
 I wanted to check how much flexibility there is in the interview timeline. When are you hoping to fill this role? I have some prior commitments, including a planned vacation in early July, and was hoping to see if it's possible to schedule the interview for the third or fourth week of July, or possibly sometime in the next two months.
 
 Of course, I completely understand if timelines are tight, and I want to make sure that asking for a later date doesn’t affect my candidacy. Please let me know what’s possible, and I’ll do my best to align accordingly.
 
+
+Could you share a bit about what to expect in the coding round? Will it be more general algorithmic questions like LeetCode-style problems, or will it focus on frontend-specific challenges that involve data structures and UI concepts?
 
 ## 7.Salary
 Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensationto be in range of ''. If you have a range in mind, I’d be happy to review and respond.
