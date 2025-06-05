@@ -42,6 +42,7 @@ When I explored Meta’s company values on the careers portal, I saw a strong al
 1. What brought you to this company? what has been most challenging for you?
 1. What are some of the challenges that someone would face at this role?
 1. what's your favourite part about working here?
+1. Can you tell me about the opportunities for career advancement here?
 
 ## 6. push out interview
 
