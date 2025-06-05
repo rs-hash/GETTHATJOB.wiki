@@ -51,7 +51,7 @@ Of course, I completely understand if timelines are tight, and I want to make su
 
 
 ## 7.Salary
-Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensation to align accordingly. If you have a range in mind, I’d be happy to review and respond.
+Based on my experience as a Senior Frontend Engineer and market standards, I’d expect the compensationto be in range of ''. If you have a range in mind, I’d be happy to review and respond.
 
 ## 12. What's your visa status
 currenttly on H1B, I would require H1B transfer
