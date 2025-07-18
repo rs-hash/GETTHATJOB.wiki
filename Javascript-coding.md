@@ -629,3 +629,761 @@ Array.prototype.myFilter = function(callback, thisArg) {
 ```js
 Array.prototype.myForEach = function(callback, thisArg) {
   for (let i = 0; i < this.length; i++) {
+    if (i in this) {
+      callback.call(thisArg, this[i], i, this);
+    }
+  }
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.find()</strong></summary>
+
+```js
+Array.prototype.myFind = function(callback, thisArg) {
+  for (let i = 0; i < this.length; i++) {
+    if (i in this && callback.call(thisArg, this[i], i, this)) {
+      return this[i];
+    }
+  }
+  return undefined;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.every()</strong></summary>
+
+```js
+Array.prototype.myEvery = function(callback, thisArg) {
+  for (let i = 0; i < this.length; i++) {
+    if (i in this && !callback.call(thisArg, this[i], i, this)) {
+      return false;
+    }
+  }
+  return true;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.some()</strong></summary>
+
+```js
+Array.prototype.mySome = function(callback, thisArg) {
+  for (let i = 0; i < this.length; i++) {
+    if (i in this && callback.call(thisArg, this[i], i, this)) {
+      return true;
+    }
+  }
+  return false;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: flat(depth)</strong></summary>
+
+```js
+function flat(arr, depth = 1) {
+  const result = [];
+
+  (function flatten(subArr, currentDepth) {
+    for (let el of subArr) {
+      if (Array.isArray(el) && currentDepth > 0) {
+        flatten(el, currentDepth - 1);
+      } else {
+        result.push(el);
+      }
+    }
+  })(arr, depth);
+
+  return result;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: deepFlatten()</strong></summary>
+
+```js
+function deepFlatten(arr) {
+  const result = [];
+
+  (function flatten(subArr) {
+    for (let el of subArr) {
+      if (Array.isArray(el)) {
+        flatten(el);
+      } else {
+        result.push(el);
+      }
+    }
+  })(arr);
+
+  return result;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: unique()</strong></summary>
+
+```js
+function unique(arr) {
+  return [...new Set(arr)];
+}
+
+// Or using reduce:
+function uniqueUsingReduce(arr) {
+  return arr.reduce((acc, item) => {
+    if (!acc.includes(item)) acc.push(item);
+    return acc;
+  }, []);
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: chunk(array, size)</strong></summary>
+
+```js
+function chunk(arr, size) {
+  const result = [];
+  for (let i = 0; i < arr.length; i += size) {
+    result.push(arr.slice(i, i + size));
+  }
+  return result;
+}
+```
+
+</details>
+
+
+## 🔹 Promise – Polyfill / Implementation Questions
+
+Essential Promise utilities and polyfills commonly asked in senior frontend interviews and real-world system implementations.
+
+---
+
+<details>
+<summary><strong>Polyfill: Promise.all()</strong></summary>
+
+```js
+function myPromiseAll(promises) {
+  return new Promise((resolve, reject) => {
+    const results = [];
+    let completed = 0;
+
+    promises.forEach((p, i) => {
+      Promise.resolve(p)
+        .then(value => {
+          results[i] = value;
+          completed++;
+          if (completed === promises.length) resolve(results);
+        })
+        .catch(reject);
+    });
+  });
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Promise.race()</strong></summary>
+
+```js
+function myPromiseRace(promises) {
+  return new Promise((resolve, reject) => {
+    promises.forEach(p => {
+      Promise.resolve(p).then(resolve).catch(reject);
+    });
+  });
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Promise.allSettled()</strong></summary>
+
+```js
+function myPromiseAllSettled(promises) {
+  return Promise.all(
+    promises.map(p =>
+      Promise.resolve(p)
+        .then(value => ({ status: "fulfilled", value }))
+        .catch(reason => ({ status: "rejected", reason }))
+    )
+  );
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Promise.resolve() and Promise.reject()</strong></summary>
+
+```js
+Promise.myResolve = function(value) {
+  return new Promise(resolve => resolve(value));
+};
+
+Promise.myReject = function(reason) {
+  return new Promise((_, reject) => reject(reason));
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: Basic Promise constructor with <code>.then()</code> chaining</strong></summary>
+
+```js
+class MyPromise {
+  constructor(executor) {
+    this.state = 'pending';
+    this.value = undefined;
+    this.reason = undefined;
+    this.onFulfilledCallbacks = [];
+    this.onRejectedCallbacks = [];
+
+    const resolve = value => {
+      if (this.state === 'pending') {
+        this.state = 'fulfilled';
+        this.value = value;
+        this.onFulfilledCallbacks.forEach(fn => fn(value));
+      }
+    };
+
+    const reject = reason => {
+      if (this.state === 'pending') {
+        this.state = 'rejected';
+        this.reason = reason;
+        this.onRejectedCallbacks.forEach(fn => fn(reason));
+      }
+    };
+
+    try {
+      executor(resolve, reject);
+    } catch (e) {
+      reject(e);
+    }
+  }
+
+  then(onFulfilled, onRejected) {
+    return new MyPromise((resolve, reject) => {
+      const fulfilled = value => {
+        try {
+          const result = onFulfilled ? onFulfilled(value) : value;
+          result instanceof MyPromise ? result.then(resolve, reject) : resolve(result);
+        } catch (e) {
+          reject(e);
+        }
+      };
+
+      const rejected = reason => {
+        try {
+          const result = onRejected ? onRejected(reason) : reason;
+          result instanceof MyPromise ? result.then(resolve, reject) : reject(result);
+        } catch (e) {
+          reject(e);
+        }
+      };
+
+      if (this.state === 'fulfilled') {
+        fulfilled(this.value);
+      } else if (this.state === 'rejected') {
+        rejected(this.reason);
+      } else {
+        this.onFulfilledCallbacks.push(fulfilled);
+        this.onRejectedCallbacks.push(rejected);
+      }
+    });
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: retry(fn, retries)</strong></summary>
+
+```js
+function retry(fn, retries = 3, delay = 0) {
+  return new Promise((resolve, reject) => {
+    function attempt(remaining) {
+      fn()
+        .then(resolve)
+        .catch(err => {
+          if (remaining <= 0) return reject(err);
+          setTimeout(() => attempt(remaining - 1), delay);
+        });
+    }
+    attempt(retries);
+  });
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: sleep(ms)</strong></summary>
+
+```js
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+// Example usage:
+sleep(1000).then(() => console.log("1 second later"));
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: task runner with concurrency control</strong></summary>
+
+```js
+function runTasks(tasks, limit) {
+  const results = [];
+  let running = 0;
+  let current = 0;
+
+  return new Promise((resolve, reject) => {
+    function runNext() {
+      if (current === tasks.length && running === 0) return resolve(results);
+      while (running < limit && current < tasks.length) {
+        const index = current++;
+        running++;
+        tasks[index]()
+          .then(res => {
+            results[index] = res;
+          })
+          .catch(reject)
+          .finally(() => {
+            running--;
+            runNext();
+          });
+      }
+    }
+
+    runNext();
+  });
+}
+
+// Example usage:
+const delayTask = (t) => () => new Promise(res => setTimeout(() => res(t), t));
+const taskList = [1000, 500, 300, 400, 700].map(delayTask);
+runTasks(taskList, 2).then(console.log); // Logs results in task order
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: timeoutPromise(promise, ms)</strong></summary>
+
+```js
+function timeoutPromise(promise, ms) {
+  const timeout = new Promise((_, reject) =>
+    setTimeout(() => reject(new Error('Promise timed out')), ms)
+  );
+  return Promise.race([promise, timeout]);
+}
+
+// Example:
+timeoutPromise(fetch('/api'), 3000)
+  .then(res => console.log('Success'))
+  .catch(err => console.error('Timeout:', err.message));
+```
+
+</details>
+
+## 🔹 DOM – Implementation-Based Questions
+
+Useful JavaScript DOM-related polyfills, utilities, and patterns often tested in interviews or used in frameworks.
+
+---
+
+<details>
+<summary><strong>Implement: Custom <code>addEventListener</code> with event delegation</strong></summary>
+
+```js
+function delegate(parent, selector, type, callback) {
+  parent.addEventListener(type, function(event) {
+    const target = event.target.closest(selector);
+    if (target && parent.contains(target)) {
+      callback.call(target, event);
+    }
+  });
+}
+
+// Example:
+delegate(document.body, '.btn', 'click', function(e) {
+  console.log('Button clicked:', this.textContent);
+});
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: querySelectorAll (basic)</strong></summary>
+
+```js
+function simpleQuerySelectorAll(tag) {
+  const result = [];
+  (function recurse(node) {
+    if (node.tagName === tag.toUpperCase()) {
+      result.push(node);
+    }
+    for (let child of node.children) {
+      recurse(child);
+    }
+  })(document.body);
+  return result;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: cloneNode (shallow and deep)</strong></summary>
+
+```js
+function customCloneNode(node, deep = false) {
+  const clone = node.cloneNode(false);
+
+  if (deep) {
+    for (let child of node.childNodes) {
+      clone.appendChild(customCloneNode(child, true));
+    }
+  }
+
+  return clone;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: Virtual DOM diff (basic)</strong></summary>
+
+```js
+function diff(oldTree, newTree) {
+  const patches = [];
+
+  function walk(oNode, nNode, index = 0) {
+    if (!oNode) {
+      patches.push({ type: 'ADD', node: nNode, index });
+    } else if (!nNode) {
+      patches.push({ type: 'REMOVE', index });
+    } else if (oNode.tag !== nNode.tag) {
+      patches.push({ type: 'REPLACE', node: nNode, index });
+    } else if (oNode.text !== nNode.text) {
+      patches.push({ type: 'TEXT', text: nNode.text, index });
+    }
+
+    const max = Math.max(
+      oNode?.children?.length || 0,
+      nNode?.children?.length || 0
+    );
+
+    for (let i = 0; i < max; i++) {
+      walk(oNode?.children?.[i], nNode?.children?.[i], i);
+    }
+  }
+
+  walk(oldTree, newTree);
+  return patches;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: lightweight templating engine</strong></summary>
+
+```js
+function renderTemplate(template, data) {
+  return template.replace(/\{\{(.*?)\}\}/g, (_, key) => data[key.trim()] ?? '');
+}
+
+// Example:
+const html = renderTemplate('<p>Hello {{ name }}!</p>', { name: 'Alice' });
+document.body.innerHTML = html;
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: detect if element is in viewport</strong></summary>
+
+```js
+function isInViewport(el) {
+  const rect = el.getBoundingClientRect();
+  return (
+    rect.top >= 0 &&
+    rect.left >= 0 &&
+    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+  );
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: <code>classList</code> methods (add, remove, toggle, contains)</strong></summary>
+
+```js
+(function() {
+  if (!('classList' in Element.prototype)) {
+    Object.defineProperty(Element.prototype, 'classList', {
+      get: function() {
+        const el = this;
+        return {
+          add: function(cls) {
+            if (!el.className.includes(cls)) el.className += ' ' + cls;
+          },
+          remove: function(cls) {
+            el.className = el.className
+              .split(' ')
+              .filter(c => c !== cls)
+              .join(' ');
+          },
+          toggle: function(cls) {
+            this.contains(cls) ? this.remove(cls) : this.add(cls);
+          },
+          contains: function(cls) {
+            return el.className.split(' ').includes(cls);
+          }
+        };
+      }
+    });
+  }
+})();
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: drag and drop (native JS)</strong></summary>
+
+```js
+function enableDragDrop(draggable, dropZone) {
+  draggable.setAttribute('draggable', true);
+
+  draggable.addEventListener('dragstart', e => {
+    e.dataTransfer.setData('text/plain', draggable.id);
+  });
+
+  dropZone.addEventListener('dragover', e => e.preventDefault());
+
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault();
+    const id = e.dataTransfer.getData('text');
+    const droppedEl = document.getElementById(id);
+    dropZone.appendChild(droppedEl);
+  });
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: CustomEvent and dispatch</strong></summary>
+
+```js
+const myEvent = new CustomEvent('myCustomEvent', {
+  detail: { message: 'Hello from custom event!' }
+});
+
+document.addEventListener('myCustomEvent', e => {
+  console.log('Custom Event Received:', e.detail.message);
+});
+
+document.dispatchEvent(myEvent);
+```
+
+</details>
+
+---
+
+## ✳️ Bonus – Mixed or Advanced Polyfill / Implementations
+
+<details>
+<summary><strong>Implement: EventEmitter class</strong></summary>
+
+```js
+class EventEmitter {
+  constructor() {
+    this.events = {};
+  }
+
+  on(event, listener) {
+    (this.events[event] ||= []).push(listener);
+  }
+
+  off(event, listener) {
+    this.events[event] = (this.events[event] || []).filter(l => l !== listener);
+  }
+
+  emit(event, ...args) {
+    (this.events[event] || []).forEach(listener => listener(...args));
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: memoize(fn)</strong></summary>
+
+```js
+function memoize(fn) {
+  const cache = new Map();
+  return function(...args) {
+    const key = JSON.stringify(args);
+    if (cache.has(key)) return cache.get(key);
+    const result = fn(...args);
+    cache.set(key, result);
+    return result;
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: lightweight Redux-like store</strong></summary>
+
+```js
+function createStore(reducer, initialState) {
+  let state = initialState;
+  const listeners = [];
+
+  return {
+    dispatch(action) {
+      state = reducer(state, action);
+      listeners.forEach(fn => fn());
+    },
+    subscribe(listener) {
+      listeners.push(listener);
+    },
+    getState() {
+      return state;
+    }
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: async function queue</strong></summary>
+
+```js
+class AsyncQueue {
+  constructor() {
+    this.queue = [];
+    this.running = false;
+  }
+
+  add(task) {
+    this.queue.push(task);
+    this.run();
+  }
+
+  async run() {
+    if (this.running) return;
+    this.running = true;
+
+    while (this.queue.length) {
+      const job = this.queue.shift();
+      await job();
+    }
+
+    this.running = false;
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: deepEqual(obj1, obj2)</strong></summary>
+
+```js
+function deepEqual(a, b) {
+  if (a === b) return true;
+
+  if (typeof a !== 'object' || typeof b !== 'object' || !a || !b) {
+    return false;
+  }
+
+  const keysA = Object.keys(a), keysB = Object.keys(b);
+  if (keysA.length !== keysB.length) return false;
+
+  return keysA.every(key => deepEqual(a[key], b[key]));
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Simulate: async/await using generator</strong></summary>
+
+```js
+function run(generatorFn) {
+  const gen = generatorFn();
+
+  function step(nextFn) {
+    let next;
+    try {
+      next = nextFn();
+    } catch (err) {
+      return Promise.reject(err);
+    }
+
+    if (next.done) return Promise.resolve(next.value);
+    return Promise.resolve(next.value).then(
+      val => step(() => gen.next(val)),
+      err => step(() => gen.throw(err))
+    );
+  }
+
+  return step(() => gen.next());
+}
+
+// Example:
+run(function* () {
+  const data = yield fetch('/api/data');
+  console.log(yield data.json());
+});
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: scheduler with requestIdleCallback fallback</strong></summary>
+
+```js
+function schedule(task) {
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(task);
+  } else {
+    setTimeout(task, 50); // fallback
+  }
+}
+```
+
+</details>
+
