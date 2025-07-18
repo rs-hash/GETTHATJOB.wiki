@@ -309,3 +309,244 @@ function throttle(fn, limit) {
 </details>
 
 ---
+
+
+
+# 🧠 JavaScript Polyfill & Implementation Questions (Senior Frontend Interview)
+
+A curated collection of hands-on JavaScript implementation and polyfill-style questions. Great for interview prep, pair programming, or team documentation.
+
+---
+
+## ✅ Standard Built-in Classes / Methods
+
+<details>
+<summary><strong>Polyfill: Object.assign()</strong></summary>
+
+```js
+if (typeof Object.assign !== 'function') {
+  Object.assign = function(target, ...sources) {
+    if (target == null) throw new TypeError('Cannot convert undefined or null to object');
+    let to = Object(target);
+    for (let source of sources) {
+      if (source != null) {
+        for (let key in source) {
+          if (Object.prototype.hasOwnProperty.call(source, key)) {
+            to[key] = source[key];
+          }
+        }
+      }
+    }
+    return to;
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Function.prototype.bind()</strong></summary>
+
+```js
+if (!Function.prototype.bind) {
+  Function.prototype.bind = function(context, ...args) {
+    const fn = this;
+    return function(...newArgs) {
+      return fn.apply(context, [...args, ...newArgs]);
+    };
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Object.create()</strong></summary>
+
+```js
+if (typeof Object.create !== 'function') {
+  Object.create = function(proto) {
+    if (proto === null || typeof proto !== 'object') {
+      throw new TypeError('Object prototype may only be an Object or null');
+    }
+    function F() {}
+    F.prototype = proto;
+    return new F();
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: debounce(fn, delay)</strong></summary>
+
+```js
+function debounce(fn, delay) {
+  let timer;
+  return function (...args) {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn.apply(this, args), delay);
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: throttle(fn, interval)</strong></summary>
+
+```js
+function throttle(fn, interval) {
+  let lastTime = 0;
+  return function (...args) {
+    const now = Date.now();
+    if (now - lastTime >= interval) {
+      lastTime = now;
+      fn.apply(this, args);
+    }
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: instanceof</strong></summary>
+
+```js
+function myInstanceOf(obj, constructor) {
+  let proto = Object.getPrototypeOf(obj);
+  while (proto !== null) {
+    if (proto === constructor.prototype) return true;
+    proto = Object.getPrototypeOf(proto);
+  }
+  return false;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: deepClone()</strong></summary>
+
+```js
+function deepClone(obj, seen = new WeakMap()) {
+  if (obj === null || typeof obj !== 'object') return obj;
+  if (seen.has(obj)) return seen.get(obj);
+  const clone = Array.isArray(obj) ? [] : {};
+  seen.set(obj, clone);
+  for (let key in obj) {
+    if (obj.hasOwnProperty(key)) {
+      clone[key] = deepClone(obj[key], seen);
+    }
+  }
+  return clone;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: custom <code>new</code> → myNew()</strong></summary>
+
+```js
+function myNew(Constructor, ...args) {
+  const obj = Object.create(Constructor.prototype);
+  const result = Constructor.apply(obj, args);
+  return result !== null && (typeof result === 'object' || typeof result === 'function') ? result : obj;
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Function.prototype.call()</strong></summary>
+
+```js
+Function.prototype.myCall = function(context, ...args) {
+  context = context || globalThis;
+  const fn = Symbol();
+  context[fn] = this;
+  const result = context[fn](...args);
+  delete context[fn];
+  return result;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Function.prototype.apply()</strong></summary>
+
+```js
+Function.prototype.myApply = function(context, args) {
+  context = context || globalThis;
+  const fn = Symbol();
+  context[fn] = this;
+  const result = context[fn](...(args || []));
+  delete context[fn];
+  return result;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: curry(fn)</strong></summary>
+
+```js
+function curry(fn) {
+  return function curried(...args) {
+    if (args.length >= fn.length) {
+      return fn(...args);
+    } else {
+      return function(...nextArgs) {
+        return curried(...args, ...nextArgs);
+      };
+    }
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: compose() and pipe()</strong></summary>
+
+```js
+// Compose: right to left
+function compose(...fns) {
+  return function (initialValue) {
+    return fns.reduceRight((acc, fn) => fn(acc), initialValue);
+  };
+}
+
+// Pipe: left to right
+function pipe(...fns) {
+  return function (initialValue) {
+    return fns.reduce((acc, fn) => fn(acc), initialValue);
+  };
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Implement: once(fn)</strong></summary>
+
+```js
+function once(fn) {
+  let called = false;
+  let result;
+  return function(...args) {
+    if (!called) {
+      result = fn.apply(this, args);
+      called = true;
+    }
+    return result;
+  };
+}
+```
+
+</details>
