@@ -550,3 +550,82 @@ function once(fn) {
 ```
 
 </details>
+
+## 🔹 Array Methods – Polyfill / Implementation Questions
+
+A collection of polyfills and utility implementations for core array behaviors often asked in interviews.
+
+---
+
+<details>
+<summary><strong>Polyfill: Array.prototype.map()</strong></summary>
+
+```js
+Array.prototype.myMap = function(callback, thisArg) {
+  const result = [];
+  for (let i = 0; i < this.length; i++) {
+    if (i in this) {
+      result.push(callback.call(thisArg, this[i], i, this));
+    }
+  }
+  return result;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.reduce()</strong></summary>
+
+```js
+Array.prototype.myReduce = function(callback, initialValue) {
+  if (typeof callback !== 'function') {
+    throw new TypeError(callback + ' is not a function');
+  }
+
+  let accumulator = initialValue;
+  let i = 0;
+
+  if (accumulator === undefined) {
+    if (this.length === 0) {
+      throw new TypeError('Reduce of empty array with no initial value');
+    }
+    accumulator = this[0];
+    i = 1;
+  }
+
+  for (; i < this.length; i++) {
+    if (i in this) {
+      accumulator = callback(accumulator, this[i], i, this);
+    }
+  }
+
+  return accumulator;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.filter()</strong></summary>
+
+```js
+Array.prototype.myFilter = function(callback, thisArg) {
+  const result = [];
+  for (let i = 0; i < this.length; i++) {
+    if (i in this && callback.call(thisArg, this[i], i, this)) {
+      result.push(this[i]);
+    }
+  }
+  return result;
+};
+```
+
+</details>
+
+<details>
+<summary><strong>Polyfill: Array.prototype.forEach()</strong></summary>
+
+```js
+Array.prototype.myForEach = function(callback, thisArg) {
+  for (let i = 0; i < this.length; i++) {
