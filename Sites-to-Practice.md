@@ -1,6 +1,9 @@
 ## FRONTEND
 ### IN PROGRESS
 1. https://www.greatfrontend.com/interviews/dashboard
+1. https://www.greatfrontend.com/questions/javascript-interview-questions/quiz
+1. https://www.greatfrontend.com/questions/html-interview-questions/quiz
+1. https://www.greatfrontend.com/questions/css-interview-questions/quiz
 ### CONCEPTS
 1. https://bigfrontend.dev/question
 1. https://www.frontendinterviewhandbook.com/
