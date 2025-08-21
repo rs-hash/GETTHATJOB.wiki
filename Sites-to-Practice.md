@@ -57,8 +57,9 @@
 
 ## Books
 
-https://www.f5.com/content/dam/f5/corp/global/pdf/ebooks/High_Performance_Browser_Networkng_Special_Edition_NGINX.pdf
-https://addyosmani.com/
+1. https://web.dev/performance:  learn Performance, Accessibility, Identity, and a lot more.
+2. High Performance Browser Networking by Ilya Grigorik, must-read to understand how the web really works. (https://www.f5.com/content/dam/f5/corp/global/pdf/ebooks/High_Performance_Browser_Networkng_Special_Edition_NGINX.pdf) 
+3. [Addy Osmani](https://www.linkedin.com/in/addyosmani/) guides on JavaScript & rendering performance.
 
 
 
