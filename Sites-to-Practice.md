@@ -55,6 +55,10 @@
 1. https://www.youtube.com/@interviewingio/videos
 
 
+## Books
+
+https://www.f5.com/content/dam/f5/corp/global/pdf/ebooks/High_Performance_Browser_Networkng_Special_Edition_NGINX.pdf
+https://addyosmani.com/
 
 
 
