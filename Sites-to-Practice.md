@@ -23,6 +23,7 @@
 
 1. https://www.greatfrontend.com/questions
 1. https://frontendlead.com/
+1. https://devtools.tech/questions/all
 
 ## DSA
 1. https://neetcode.io/practice?tab=neetcode150
