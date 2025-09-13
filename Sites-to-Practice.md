@@ -20,7 +20,7 @@
 1. https://www.greatfrontend.com/questions
 1. https://preparefrontend.com/home
 
-
+1. https://github.com/Devtools-Tech-Team/front-end-interview-questions?tab=readme-ov-file
 1. https://www.greatfrontend.com/questions
 1. https://frontendlead.com/
 1. https://devtools.tech/questions/all
