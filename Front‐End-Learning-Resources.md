@@ -1,7 +1,7 @@
 # Front-End Learning Resources
 
-ROADMAP - https://www.greatfrontend.com/interviews/dashboard#recommended-preparation
-OVERVIEW - https://www.frontendinterviewhandbook.com/introduction
+* ROADMAP - https://www.greatfrontend.com/interviews/dashboard#recommended-preparation
+* OVERVIEW - https://www.frontendinterviewhandbook.com/introduction
 | Topic | Subtopics / Focus | Free Learning Links |
 |-------|-----------------|------------------|
 | **Front end coding** |  | [greatfrontend](https://www.greatfrontend.com/front-end-interview-playbook) |
