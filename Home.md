@@ -11,6 +11,7 @@
 1. [behavioral-interviews](https://github.com/ashishps1/awesome-behavioral-interviews)
 1. [preparation-checklist](https://github.com/rs-hash/GETTHATJOB/wiki/preparation-checklist)
 1. [Skill-Matrix](https://github.com/rs-hash/GETTHATJOB/wiki/Interview-Prep-Skill-Matrix)
+1. [Learning Resources](https://github.com/rs-hash/GETTHATJOB/wiki/Front%E2%80%90End-Learning-Resources)
 ## DSA
 1. [DSA-CONCEPTS](https://github.com/rs-hash/GETTHATJOB/wiki/DSA-CONCEPTS)
 1. [Time-complexity-and-space-complexity](https://github.com/rs-hash/GETTHATJOB/wiki/Time-complexity-and-space-complexity)
