@@ -1,5 +1,6 @@
 ## LEARN PLAN
 1. https://frontendlead.com/handbook/introduction 
+1. https://learnersbucket.com/
 
 ## Preparation
 1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
