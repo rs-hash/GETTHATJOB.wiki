@@ -25,7 +25,7 @@ A **Stack** is a **linear data structure** that follows the principle:
 | `isEmpty()` | Check if empty |
 | `size()` | Number of elements |
 
-<pre><code class="language-js">
+```js
 class Stack {
   constructor() {
     this.items = [];
@@ -52,10 +52,9 @@ class Stack {
     return this.items.length;
   }
 }
-</code></pre>
 
----
 
+```
 ## 🧩 3. Why Stacks Matter (Front-End Context)
 
 | Use Case | Description |
@@ -70,7 +69,7 @@ class Stack {
 
 ## 🧠 4. JavaScript Call Stack Example
 
-<pre><code class="language-js">
+```js
 function first() {
   console.log('First');
   second();
@@ -82,7 +81,7 @@ function second() {
 }
 
 first();
-</code></pre>
+```
 
 **Call Stack sequence:**
 * push first()
@@ -96,7 +95,8 @@ first();
 ## 💡 5. Common Stack Interview Problems
 
 ### 🔁 Reverse a String
-<pre><code class="language-js">
+
+```js
 function reverseString(str) {
   const stack = [];
   for (let ch of str) stack.push(ch);
@@ -106,12 +106,13 @@ function reverseString(str) {
 }
 
 console.log(reverseString("hello")); // "olleh"
-</code></pre>
+```
 
 ---
 
 ### ✅ Valid Parentheses
-<pre><code class="language-js">
+
+```js
 function isValidParentheses(s) {
   const stack = [];
   const map = { ')': '(', ']': '[', '}': '{' };
@@ -125,12 +126,12 @@ function isValidParentheses(s) {
 }
 
 console.log(isValidParentheses("([{}])")); // true
-</code></pre>
+```
 
 ---
 
 ### 📉 Min Stack
-<pre><code class="language-js">
+```js
 class MinStack {
   constructor() {
     this.stack = [];
@@ -156,12 +157,12 @@ class MinStack {
     return this.minStack[this.minStack.length - 1];
   }
 }
-</code></pre>
+```
 
 ---
 
 ### 🧮 Evaluate Postfix Expression
-<pre><code class="language-js">
+```js
 function evaluatePostfix(expr) {
   const stack = [];
   const tokens = expr.split(' ');
@@ -183,12 +184,12 @@ function evaluatePostfix(expr) {
 }
 
 console.log(evaluatePostfix("2 3 1 * + 9 -")); // -4
-</code></pre>
+```
 
 ---
 
 ### ⚡ Next Greater Element
-<pre><code class="language-js">
+```js
 function nextGreaterElements(nums) {
   const result = Array(nums.length).fill(-1);
   const stack = [];
@@ -205,12 +206,12 @@ function nextGreaterElements(nums) {
 
 console.log(nextGreaterElements([2, 1, 2, 4, 3]));
 // [4, 2, 4, -1, -1]
-</code></pre>
+```
 
 ---
 
 ### 🌐 Browser History Simulation
-<pre><code class="language-js">
+```js
 class BrowserHistory {
   constructor(homepage) {
     this.backStack = [];
@@ -238,7 +239,7 @@ class BrowserHistory {
     return this.current;
   }
 }
-</code></pre>
+```
 
 ---
 
@@ -264,7 +265,7 @@ class BrowserHistory {
 | **Simulating Recursion** | Iterative DFS | DOM tree traversal |
 
 ### Example — Monotonic Stack (Stock Span)
-<pre><code class="language-js">
+```js
 function stockSpan(prices) {
   const stack = []; // [index, price]
   const result = [];
@@ -280,13 +281,13 @@ function stockSpan(prices) {
 
 console.log(stockSpan([100, 80, 60, 70, 60, 75, 85]));
 // [1, 1, 1, 2, 1, 4, 6]
-</code></pre>
+```
 
 ---
 
 ## 🧱 8. React Example — Undo/Redo Stack
 
-<pre><code class="language-js">
+```js
 function useUndo(initialValue) {
   const [present, setPresent] = React.useState(initialValue);
   const past = React.useRef([]);
@@ -312,7 +313,7 @@ function useUndo(initialValue) {
 
   return { present, set, undo, redo };
 }
-</code></pre>
+```
 
 ---
 
