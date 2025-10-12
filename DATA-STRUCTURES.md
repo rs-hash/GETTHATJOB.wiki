@@ -307,18 +307,18 @@ That answer almost always points to the **right data structure** and **pattern**
 ## Section 1: 🧱 Stack
 
 <details>
-<summary>Concept: Stack (LIFO)</summary>
+ <summary>Concept: Stack (LIFO)</summary>
 
-- **Description:** Last-In-First-Out structure.  
-- **Use cases:** Undo/redo, nested parsing, recursion simulation, backtracking.
+> - **Description:** Last-In-First-Out structure.  
+> - **Use cases:** Undo/redo, nested parsing, recursion simulation, backtracking.
 
 </details>
 
 <details>
 <summary>Problem 1: Valid Parentheses</summary>
 
-**Description:** Check if a string of `()[]{}` is valid (properly nested).  
-**Why Stack:** Tracks the last unclosed element.
+> * **Description:** Check if a string of `()[]{}` is valid (properly nested).  
+> * **Why Stack:** Tracks the last unclosed element.
 
 ```js
 function isValid(s) {
@@ -332,10 +332,11 @@ function isValid(s) {
   return stack.length === 0;
 }
 ```
-</details> <details> <summary>Problem 2: Min Stack</summary>
+</details> <details> 
+<summary>Problem 2: Min Stack</summary>
 
-Description: Implement a stack that supports push, pop, top, and getMin in O(1).
-Why Stack: Maintain history of minimums efficiently.
+> * Description: Implement a stack that supports push, pop, top, and getMin in O(1).
+> * Why Stack: Maintain history of minimums efficiently.
 ```js
 class MinStack {
   constructor() { this.stack = []; this.minStack = []; }
@@ -350,10 +351,12 @@ class MinStack {
 
 
 ```
-</details> <details> <summary>Problem 3: Decode String (Nested)</summary>
+</details> 
 
-Description: Decode "3[a2[c]]" → "accaccacc".
-Why Stack: Tracks nested repeat counts and partial strings.
+<details> <summary>Problem 3: Decode String (Nested)</summary>
+
+> 1. Description: Decode "3[a2[c]]" → "accaccacc".
+> 1. Why Stack: Tracks nested repeat counts and partial strings.
 ```js
 function decodeString(s) {
   const stackNum = [], stackStr = [];
@@ -370,8 +373,8 @@ function decodeString(s) {
 </details> 
 <details> <summary>Problem 4: Simplify Path</summary>
 
-Description: Simplify "/a/./b/../../c/" → "/c".
-Why Stack: Track directories in LIFO order to handle ...
+> * Description: Simplify "/a/./b/../../c/" → "/c".
+> * Why Stack: Track directories in LIFO order to handle ...
 ```js
 
 function simplifyPath(path) {
@@ -392,16 +395,16 @@ function simplifyPath(path) {
 <details>
 <summary>Concept: Queue / Priority Queue</summary>
 
-- **Queue (FIFO):** First-In-First-Out, used in BFS, event scheduling, streaming.  
-- **Priority Queue / Heap:** Efficiently retrieve min/max, used in Top-K, task scheduling.
+> - * **Queue (FIFO):** First-In-First-Out, used in BFS, event scheduling, streaming.  
+> - * **Priority Queue / Heap:** Efficiently retrieve min/max, used in Top-K, task scheduling.
 
 </details>
 
 <details>
 <summary>Problem 1: Sliding Window Maximum</summary>
 
-**Description:** Find max in every window of size `k`.  
-**Why Queue/Deque:** Keep candidate maximums efficiently.
+> * **Description:** Find max in every window of size `k`.  
+> * **Why Queue/Deque:** Keep candidate maximums efficiently.
 
 ```js
 function maxSlidingWindow(nums,k){
@@ -417,8 +420,8 @@ function maxSlidingWindow(nums,k){
 ```
 </details> <details> <summary>Problem 2: Rotten Oranges (BFS)</summary>
 
-Description: Grid where rotten oranges infect neighbors per minute; find minimum time.
-Why Queue: BFS ensures level-by-level traversal simulates time steps.
+> * Description: Grid where rotten oranges infect neighbors per minute; find minimum time.
+> * Why Queue: BFS ensures level-by-level traversal simulates time steps.
 ```js
 function orangesRotting(grid){
   const m=grid.length, n=grid[0].length;
@@ -451,8 +454,8 @@ function orangesRotting(grid){
 ```
 </details> <details> <summary>Problem 3: Kth Largest Element (Min Heap)</summary>
 
-Description: Find Kth largest element in array.
-Why Heap: Maintains top K efficiently without sorting entire array.
+> * Description: Find Kth largest element in array.
+> * Why Heap: Maintains top K efficiently without sorting entire array.
 ```js
 class MinHeap {
   constructor(){ this.heap=[]; }
@@ -500,17 +503,17 @@ function findKthLargest(nums,k){
 <details>
 <summary>Concept</summary>
 
-- **Set:** Stores unique values. Fast existence checks.  
-- **Map / Object / ES6 Map:** Key-value store. Average O(1) lookup.  
-- **Hash Table:** Underlying implementation for JS objects/sets.
+> * - **Set:** Stores unique values. Fast existence checks.  
+> * - **Map / Object / ES6 Map:** Key-value store. Average O(1) lookup.  
+> * - **Hash Table:** Underlying implementation for JS objects/sets.
 
 </details>
 
 <details>
 <summary>Problem 1: Two Sum</summary>
 
-**Description:** Find indices of two numbers that sum to target.  
-**Why Map:** Allows O(1) lookup for complement.
+> * **Description:** Find indices of two numbers that sum to target.  
+> * **Why Map:** Allows O(1) lookup for complement.
 
 ```js
 function twoSum(nums,target){
@@ -524,8 +527,8 @@ function twoSum(nums,target){
 ```
 </details> <details> <summary>Problem 2: Longest Substring Without Repeating Characters</summary>
 
-Description: Find maximum length substring without repeating characters.
-Why Set: Efficiently track unique characters in sliding window.
+> * Description: Find maximum length substring without repeating characters.
+> * Why Set: Efficiently track unique characters in sliding window.
 ```js
 function lengthOfLongestSubstring(s){
   const set=new Set();
@@ -545,8 +548,8 @@ function lengthOfLongestSubstring(s){
 <details>
 <summary>Concept</summary>
 
-- Linear structure of nodes pointing to next (and optionally prev).  
-- Use cases: Dynamic sequences, history (undo/redo), carousel slides, LRU cache.
+> * - Linear structure of nodes pointing to next (and optionally prev).  
+> * - Use cases: Dynamic sequences, history (undo/redo), carousel slides, LRU cache.
 
 </details>
 
@@ -565,7 +568,7 @@ function reverseList(head){
   return prev;
 }
 ```
-Why Linked List: Reversing a dynamic sequence efficiently in-place.
+> Why Linked List: Reversing a dynamic sequence efficiently in-place.
 
 </details>
 
@@ -582,7 +585,7 @@ function hasCycle(head){
 }
 
 ```
-Why Linked List: Floyd’s cycle detection leverages pointers for O(1) space.
+> Why Linked List: Floyd’s cycle detection leverages pointers for O(1) space.
 
 </details> 
 
@@ -601,7 +604,7 @@ function mergeTwoLists(l1,l2){
 }
 
 ```
-Why Linked List: Efficiently merge two sorted sequences without extra space.
+> Why Linked List: Efficiently merge two sorted sequences without extra space.
 
 </details> 
 
@@ -610,9 +613,9 @@ Why Linked List: Efficiently merge two sorted sequences without extra space.
 <details>
 <summary>Concept</summary>
 
-- **BST:** left < root < right.  
-- **Traversals:** Preorder, Inorder, Postorder, BFS.  
-- **Height:** Depth of tree, important for balancing, recursion, and depth-based algorithms.
+> * **BST:** left < root < right.  
+> * **Traversals:** Preorder, Inorder, Postorder, BFS.  
+> * **Height:** Depth of tree, important for balancing, recursion, and depth-based algorithms.
 
 </details>
 
@@ -629,7 +632,7 @@ function inorder(root,res=[]){
 }
 
 ```
-Why BST: Retrieves elements in sorted order.
+> Why BST: Retrieves elements in sorted order.
 
 </details>
 
@@ -645,7 +648,7 @@ function lowestCommonAncestor(root,p,q){
 }
 ```
 
-Why BST: Finds intersection of two paths efficiently using recursion.
+> Why BST: Finds intersection of two paths efficiently using recursion.
 
 </details> <details> <summary>Problem 3: Height of Binary Tree</summary>
 
@@ -656,7 +659,7 @@ function height(root){
 }
 
 ```
-Why Tree: Height is fundamental for balancing and performance in recursive algorithms.
+> Why Tree: Height is fundamental for balancing and performance in recursive algorithms.
 
 </details> 
 
@@ -665,8 +668,8 @@ Why Tree: Height is fundamental for balancing and performance in recursive algor
 <details>
 <summary>Concept: Trie</summary>
 
-- Prefix tree for storing strings efficiently.  
-- Use cases: Autocomplete, prefix search, dictionary, spell check.
+> - Prefix tree for storing strings efficiently.  
+> - Use cases: Autocomplete, prefix search, dictionary, spell check.
 
 ```js
 class TrieNode{
@@ -706,20 +709,20 @@ class Trie{
 <details> 
 <summary>Concept: Heap (Min/Max)</summary>
 
-Complete binary tree; parent smaller/larger than children.
+> * Complete binary tree; parent smaller/larger than children.
 
-Efficient for priority operations, top-K, streaming data.
+> * Efficient for priority operations, top-K, streaming data.
 
-See MinHeap examples in Queue Section.
+> * See MinHeap examples in Queue Section.
 
 </details> 
 
 <details> 
 <summary>Concept: Graphs</summary>
 
-Represent relationships; adjacency list for efficient storage.
+> * Represent relationships; adjacency list for efficient storage.
 
-BFS/DFS for traversal, shortest path, dependency resolution.
+> * BFS/DFS for traversal, shortest path, dependency resolution.
 
 ```js
 // BFS
@@ -750,7 +753,7 @@ const graph={
 };
 ```
 
-Why Graph: BFS ensures level-by-level processing; adjacency list saves memory for sparse graphs.
+> Why Graph: BFS ensures level-by-level processing; adjacency list saves memory for sparse graphs.
 
 </details> 
 
@@ -774,7 +777,7 @@ function numIslands(grid){
 }
 
 ```
-Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
+> Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
 
 </details> 
 
@@ -785,13 +788,13 @@ Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected componen
 <details>
 <summary>Concept</summary>
 
-- Many front-end problems relate to:
-  - Nested structures → **Stack**
-  - Event loops / async streams → **Queue**
-  - Sliding window → **Live charts / scroll**
-  - Autocomplete → **Trie**
-  - Dependency resolution → **Graph / Topological Sort**
-- Key idea: Identify the **pattern first**, then implement **optimal solution**.
+> - Many front-end problems relate to:
+>   - Nested structures → **Stack**
+>   - Event loops / async streams → **Queue**
+>   - Sliding window → **Live charts / scroll**
+>   - Autocomplete → **Trie**
+>   - Dependency resolution → **Graph / Topological Sort**
+> - Key idea: Identify the **pattern first**, then implement **optimal solution**.
 
 </details>
 
@@ -835,19 +838,19 @@ Use Case: Scheduling, animation delays, next-event computation.
 
 </details> <details> <summary>Example 3: Sliding Window Maximum (Queue)</summary>
 
-Already covered in Queue Section, used in live UI streaming, charts, scroll windows.
+> Already covered in Queue Section, used in live UI streaming, charts, scroll windows.
 
 </details> 
 
 <details> <summary>Tip</summary>
 
-Focus on patterns first, then implementation.
+> Focus on patterns first, then implementation.
 
-Identify Stack / Queue / Sliding Window / Trie / Graph / DP in UI scenarios.
+> Identify Stack / Queue / Sliding Window / Trie / Graph / DP in UI scenarios.
 
-Keep JS/ES6 idiomatic solutions.
+> Keep JS/ES6 idiomatic solutions.
 
-Use <details> for wiki cheat sheet readability.
+> Use <details> for wiki cheat sheet readability.
 
 </details> 
 
