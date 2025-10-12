@@ -298,350 +298,91 @@ That answer almost always points to the **right data structure** and **pattern**
 ---
 
 
+# 🧠 Senior Front-End DSA & Patterns Cheat Sheet
+
+> Complete Front-End Interview Reference. Collapsible sections for readability.
+
+---
+
+## Section 1: 🧱 Stack
+
 <details>
-<summary><h2> 1. 🧠 Stack — Complete Guide</h2></summary>
+<summary>Concept: Stack (LIFO)</summary>
 
----
-
-## 🚀 1. What Is a Stack?
-
-A **Stack** is a **linear data structure** that follows the principle:
-
-> **LIFO** — *Last In, First Out.*
-
-**Analogy:** Think of a stack of plates — you can only remove (pop) the top plate first.
-
----
-
-## ⚙️ 2. Core Operations
-
-| Operation | Description |
-|------------|--------------|
-| `push(x)` | Add element to top |
-| `pop()` | Remove element from top |
-| `peek()` | View top element |
-| `isEmpty()` | Check if empty |
-| `size()` | Number of elements |
-
-```js
-class Stack {
-  constructor() {
-    this.items = [];
-  }
-
-  push(element) {
-    this.items.push(element);
-  }
-
-  pop() {
-    if (this.isEmpty()) throw new Error("Stack Underflow");
-    return this.items.pop();
-  }
-
-  peek() {
-    return this.items[this.items.length - 1];
-  }
-
-  isEmpty() {
-    return this.items.length === 0;
-  }
-
-  size() {
-    return this.items.length;
-  }
-}
-
-
-```
-## 🧩 3. Why Stacks Matter (Front-End Context)
-
-| Use Case | Description |
-|-----------|-------------|
-| **Undo/Redo** | Editor actions stored in stack |
-| **Browser History** | Back/forward navigation stacks |
-| **Call Stack (JS runtime)** | Function execution management |
-| **Bracket Matching** | Syntax/validation |
-| **DOM Traversal (DFS)** | Recursive tree rendering |
-
----
-
-## 🧠 4. JavaScript Call Stack Example
-
-```js
-function first() {
-  console.log('First');
-  second();
-  console.log('Back to first');
-}
-
-function second() {
-  console.log('Second');
-}
-
-first();
-```
-
-**Call Stack sequence:**
-* push first()
-* push second()
-* pop second()
-* pop first()
-
-
----
-
-## 💡 5. Common Stack Interview Problems
-
-### 🔁 Reverse a String
-
-```js
-function reverseString(str) {
-  const stack = [];
-  for (let ch of str) stack.push(ch);
-  let reversed = '';
-  while (stack.length) reversed += stack.pop();
-  return reversed;
-}
-
-console.log(reverseString("hello")); // "olleh"
-```
-
----
-
-### ✅ Valid Parentheses
-
-```js
-function isValidParentheses(s) {
-  const stack = [];
-  const map = { ')': '(', ']': '[', '}': '{' };
-
-  for (let ch of s) {
-    if (['(', '[', '{'].includes(ch)) stack.push(ch);
-    else if (stack.pop() !== map[ch]) return false;
-  }
-
-  return stack.length === 0;
-}
-
-console.log(isValidParentheses("([{}])")); // true
-```
-
----
-
-### 📉 Min Stack
-```js
-class MinStack {
-  constructor() {
-    this.stack = [];
-    this.minStack = [];
-  }
-
-  push(x) {
-    this.stack.push(x);
-    const min = this.minStack.length ? Math.min(x, this.getMin()) : x;
-    this.minStack.push(min);
-  }
-
-  pop() {
-    this.stack.pop();
-    this.minStack.pop();
-  }
-
-  top() {
-    return this.stack[this.stack.length - 1];
-  }
-
-  getMin() {
-    return this.minStack[this.minStack.length - 1];
-  }
-}
-```
-
----
-
-### 🧮 Evaluate Postfix Expression
-```js
-function evaluatePostfix(expr) {
-  const stack = [];
-  const tokens = expr.split(' ');
-
-  for (let token of tokens) {
-    if (!isNaN(token)) stack.push(Number(token));
-    else {
-      const b = stack.pop();
-      const a = stack.pop();
-      switch (token) {
-        case '+': stack.push(a + b); break;
-        case '-': stack.push(a - b); break;
-        case '*': stack.push(a * b); break;
-        case '/': stack.push(a / b); break;
-      }
-    }
-  }
-  return stack.pop();
-}
-
-console.log(evaluatePostfix("2 3 1 * + 9 -")); // -4
-```
-
----
-
-### ⚡ Next Greater Element
-```js
-function nextGreaterElements(nums) {
-  const result = Array(nums.length).fill(-1);
-  const stack = [];
-
-  for (let i = 0; i < nums.length; i++) {
-    while (stack.length && nums[i] > nums[stack[stack.length - 1]]) {
-      const idx = stack.pop();
-      result[idx] = nums[i];
-    }
-    stack.push(i);
-  }
-  return result;
-}
-
-console.log(nextGreaterElements([2, 1, 2, 4, 3]));
-// [4, 2, 4, -1, -1]
-```
-
----
-
-### 🌐 Browser History Simulation
-```js
-class BrowserHistory {
-  constructor(homepage) {
-    this.backStack = [];
-    this.forwardStack = [];
-    this.current = homepage;
-  }
-
-  visit(url) {
-    this.backStack.push(this.current);
-    this.current = url;
-    this.forwardStack = [];
-  }
-
-  back() {
-    if (!this.backStack.length) return this.current;
-    this.forwardStack.push(this.current);
-    this.current = this.backStack.pop();
-    return this.current;
-  }
-
-  forward() {
-    if (!this.forwardStack.length) return this.current;
-    this.backStack.push(this.current);
-    this.current = this.forwardStack.pop();
-    return this.current;
-  }
-}
-```
-
----
-
-## 🧮 6. Complexity
-
-| Operation | Time | Space |
-|------------|------|--------|
-| `push()` | O(1) | O(n) |
-| `pop()` | O(1) | O(n) |
-| `peek()` | O(1) | O(1) |
-| `isEmpty()` | O(1) | O(1) |
-| `size()` | O(1) | O(1) |
-
----
-
-## ⚔️ 7. Advanced Concepts
-
-| Concept | Description | Use Case |
-|----------|--------------|----------|
-| **Monotonic Stack** | Stack maintaining order (inc/dec) | Next Greater Element |
-| **Double Stack** | Undo/Redo or Min/Max tracking | Editors, browsers |
-| **Two-in-One Stack** | Shared memory for two stacks | Space optimization |
-| **Simulating Recursion** | Iterative DFS | DOM tree traversal |
-
-### Example — Monotonic Stack (Stock Span)
-```js
-function stockSpan(prices) {
-  const stack = []; // [index, price]
-  const result = [];
-
-  for (let i = 0; i < prices.length; i++) {
-    while (stack.length && stack[stack.length - 1][1] <= prices[i]) stack.pop();
-    result[i] = stack.length === 0 ? i + 1 : i - stack[stack.length - 1][0];
-    stack.push([i, prices[i]]);
-  }
-
-  return result;
-}
-
-console.log(stockSpan([100, 80, 60, 70, 60, 75, 85]));
-// [1, 1, 1, 2, 1, 4, 6]
-```
-
----
-
-## 🧱 8. React Example — Undo/Redo Stack
-
-```js
-function useUndo(initialValue) {
-  const [present, setPresent] = React.useState(initialValue);
-  const past = React.useRef([]);
-  const future = React.useRef([]);
-
-  const undo = () => {
-    if (!past.current.length) return;
-    future.current.push(present);
-    setPresent(past.current.pop());
-  };
-
-  const redo = () => {
-    if (!future.current.length) return;
-    past.current.push(present);
-    setPresent(future.current.pop());
-  };
-
-  const set = (val) => {
-    past.current.push(present);
-    future.current = [];
-    setPresent(val);
-  };
-
-  return { present, set, undo, redo };
-}
-```
-
----
-
-## 🧠 9. Interview Checklist
-
-✅ Understand LIFO principle  
-✅ Implement Stack manually  
-✅ Know stack operations & complexities  
-✅ Practice real-world use cases  
-✅ Learn call stack & recursion  
-✅ Master monotonic stacks  
-✅ Apply in React / UI problems  
-
----
-
-## 🏁 10. Practice Problems
-
-1. Reverse a string  
-2. Valid parentheses  
-3. Min stack  
-4. Evaluate postfix  
-5. Next greater element  
-6. Daily Temperatures  
-7. Decode string (`"3[a2[c]]"`)  
-8. Simplify path (`"/a/./b/../../c/"`)  
-9. Largest rectangle in histogram  
-10. Undo/Redo system  
-
----
+- **Description:** Last-In-First-Out structure.  
+- **Use cases:** Undo/redo, nested parsing, recursion simulation, backtracking.
 
 </details>
 
+<details>
+<summary>Problem 1: Valid Parentheses</summary>
 
+**Description:** Check if a string of `()[]{}` is valid (properly nested).  
+**Why Stack:** Tracks the last unclosed element.
+
+```js
+function isValid(s) {
+  const stack = [];
+  const map = { ')':'(', ']':'[', '}':'{' };
+  for (let ch of s) {
+    if (map[ch]) {
+      if (stack.pop() !== map[ch]) return false;
+    } else stack.push(ch);
+  }
+  return stack.length === 0;
+}
+```
+</details> <details> <summary>Problem 2: Min Stack</summary>
+
+Description: Implement a stack that supports push, pop, top, and getMin in O(1).
+Why Stack: Maintain history of minimums efficiently.
+```js
+class MinStack {
+  constructor() { this.stack = []; this.minStack = []; }
+  push(val) {
+    this.stack.push(val);
+    this.minStack.push(Math.min(val, this.minStack[this.minStack.length-1] ?? val));
+  }
+  pop() { this.stack.pop(); this.minStack.pop(); }
+  top() { return this.stack[this.stack.length-1]; }
+  getMin() { return this.minStack[this.minStack.length-1]; }
+}
+
+
+```
+</details> <details> <summary>Problem 3: Decode String (Nested)</summary>
+
+Description: Decode "3[a2[c]]" → "accaccacc".
+Why Stack: Tracks nested repeat counts and partial strings.
+```js
+function decodeString(s) {
+  const stackNum = [], stackStr = [];
+  let curNum=0, curStr='';
+  for (let ch of s) {
+    if(!isNaN(ch)) curNum = curNum*10 + (+ch);
+    else if(ch==='['){ stackNum.push(curNum); curNum=0; stackStr.push(curStr); curStr=''; }
+    else if(ch===']'){ curStr = stackStr.pop() + curStr.repeat(stackNum.pop()); }
+    else curStr += ch;
+  }
+  return curStr;
+}
+```
+</details> 
+<details> <summary>Problem 4: Simplify Path</summary>
+
+Description: Simplify "/a/./b/../../c/" → "/c".
+Why Stack: Track directories in LIFO order to handle ...
+```js
+
+function simplifyPath(path) {
+  const stack = [];
+  const parts = path.split('/');
+  for (let part of parts) {
+    if(part===''||part=='.') continue;
+    if(part==='..') stack.pop(); else stack.push(part);
+  }
+  return '/' + stack.join('/');
+}
+
+```
+</details> 
