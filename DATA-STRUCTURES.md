@@ -659,6 +659,7 @@ function height(root){
 Why Tree: Height is fundamental for balancing and performance in recursive algorithms.
 
 </details> 
+
 ## Section 6: 🌲 Trie / Heap / Graph
 
 <details>
@@ -746,7 +747,9 @@ const graph={
 
 Why Graph: BFS ensures level-by-level processing; adjacency list saves memory for sparse graphs.
 
-</details> <details> <summary>Problem: Number of Islands (Grid BFS/DFS)</summary>
+</details> 
+
+<details> <summary>Problem: Number of Islands (Grid BFS/DFS)</summary>
 ```js
 function numIslands(grid){
   const m=grid.length,n=grid[0].length;
@@ -766,6 +769,7 @@ function numIslands(grid){
 Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
 
 </details> 
+
 ## Section 7: 💡 Front-End Focused Patterns
 
 <details>
@@ -799,7 +803,10 @@ function nextGreater(nums){
 
 Use Case: Layout/render calculations, DOM animations.
 
-</details> <details> <summary>Example 2: Daily Temperatures (Monotonic Stack)</summary>
+</details> 
+
+<details> <summary>Example 2: Daily Temperatures (Monotonic Stack)</summary>
+
 ```js
 function dailyTemperatures(T){
   const stack=[], res=Array(T.length).fill(0);
@@ -820,7 +827,9 @@ Use Case: Scheduling, animation delays, next-event computation.
 
 Already covered in Queue Section, used in live UI streaming, charts, scroll windows.
 
-</details> <details> <summary>Tip</summary>
+</details> 
+
+<details> <summary>Tip</summary>
 
 Focus on patterns first, then implementation.
 
@@ -833,257 +842,3 @@ Use <details> for wiki cheat sheet readability.
 </details> 
 
 
-Why Linked List: Reversing a dynamic sequence efficiently in-place.
-
-</details> <details> <summary>Problem 2: Detect Cycle</summary>
-```js
-function hasCycle(head){
-  let slow=head, fast=head;
-  while(fast && fast.next){
-    slow=slow.next; fast=fast.next.next;
-    if(slow===fast) return true;
-  }
-  return false;
-}
-
-```
-Why Linked List: Floyd’s cycle detection leverages pointers for O(1) space.
-
-</details> <details> <summary>Problem 3: Merge Two Sorted Lists</summary>
-```js
-function mergeTwoLists(l1,l2){
-  const dummy={next:null}; let cur=dummy;
-  while(l1 && l2){
-    if(l1.val<l2.val){ cur.next=l1; l1=l1.next; }
-    else{ cur.next=l2; l2=l2.next; }
-    cur=cur.next;
-  }
-  cur.next=l1||l2;
-  return dummy.next;
-}
-```
-
-Why Linked List: Efficiently merge two sorted sequences without extra space.
-
-</details> 
-## Section 5: 🌳 BST / Tree Traversals / Heights
-
-<details>
-<summary>Concept</summary>
-
-- **BST:** left < root < right.  
-- **Traversals:** Preorder, Inorder, Postorder, BFS.  
-- **Height:** Depth of tree, important for balancing, recursion, and depth-based algorithms.
-
-</details>
-
-<details>
-<summary>Problem 1: Inorder Traversal</summary>
-
-```js
-function inorder(root,res=[]){
-  if(!root) return;
-  inorder(root.left,res);
-  res.push(root.val);
-  inorder(root.right,res);
-  return res;
-}
-
-```
-Why BST: Retrieves elements in sorted order.
-
-</details> <details> <summary>Problem 2: Lowest Common Ancestor</summary>
-```js
-function lowestCommonAncestor(root,p,q){
-  if(!root||root===p||root===q) return root;
-  const left=lowestCommonAncestor(root.left,p,q);
-  const right=lowestCommonAncestor(root.right,p,q);
-  if(left && right) return root;
-  return left || right;
-}
-```
-
-Why BST: Finds intersection of two paths efficiently using recursion.
-
-</details> <details> <summary>Problem 3: Height of Binary Tree</summary>
-```js
-function height(root){
-  if(!root) return 0;
-  return 1 + Math.max(height(root.left), height(root.right));
-}
-
-```
-Why Tree: Height is fundamental for balancing and performance in recursive algorithms.
-
-</details> 
-## Section 6: 🌲 Trie / Heap / Graph
-
-<details>
-<summary>Concept: Trie</summary>
-
-- Prefix tree for storing strings efficiently.  
-- Use cases: Autocomplete, prefix search, dictionary, spell check.
-
-```js
-class TrieNode{
-  constructor(){ this.children={}; this.isWord=false; }
-}
-
-class Trie{
-  constructor(){ this.root=new TrieNode(); }
-  insert(word){
-    let node=this.root;
-    for(let c of word){
-      if(!node.children[c]) node.children[c]=new TrieNode();
-      node=node.children[c];
-    }
-    node.isWord=true;
-  }
-  search(word){
-    let node=this.root;
-    for(let c of word){
-      if(!node.children[c]) return false;
-      node=node.children[c];
-    }
-    return node.isWord;
-  }
-  startsWith(prefix){
-    let node=this.root;
-    for(let c of prefix){
-      if(!node.children[c]) return false;
-      node=node.children[c];
-    }
-    return true;
-  }
-}
-```
-</details> <details> <summary>Concept: Heap (Min/Max)</summary>
-
-Complete binary tree; parent smaller/larger than children.
-
-Efficient for priority operations, top-K, streaming data.
-
-See MinHeap examples in Queue Section.
-
-</details> <details> <summary>Concept: Graphs</summary>
-
-Represent relationships; adjacency list for efficient storage.
-
-BFS/DFS for traversal, shortest path, dependency resolution.
-
-```js
-function bfs(graph,start){
-  const visited=new Set();
-  const queue=[start];
-  const result=[];
-  visited.add(start);
-  while(queue.length){
-    const node=queue.shift();
-    result.push(node);
-    for(const nei of graph[node]){
-      if(!visited.has(nei)){
-        visited.add(nei);
-        queue.push(nei);
-      }
-    }
-  }
-  return result;
-}
-
-// Example adjacency list
-const graph={
-  0:[1,2],
-  1:[0,3],
-  2:[0,3],
-  3:[1,2]
-};
-```
-
-Why Graph: BFS ensures level-by-level processing; adjacency list saves memory for sparse graphs.
-
-</details> <details> <summary>Problem: Number of Islands (Grid BFS/DFS)</summary>
-```js
-function numIslands(grid){
-  const m=grid.length,n=grid[0].length;
-  let res=0;
-  function dfs(i,j){
-    if(i<0||j<0||i>=m||j>=n||grid[i][j]==='0') return;
-    grid[i][j]='0';
-    dfs(i+1,j); dfs(i-1,j); dfs(i,j+1); dfs(i,j-1);
-  }
-  for(let i=0;i<m;i++)
-    for(let j=0;j<n;j++)
-      if(grid[i][j]==='1'){ dfs(i,j); res++; }
-  return res;
-}
-```
-
-Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
-
-</details> 
-
-## Section 7: 💡 Front-End Focused Patterns
-
-<details>
-<summary>Concept</summary>
-
-- Many front-end problems relate to:
-  - Nested structures → **Stack**
-  - Event loops / async streams → **Queue**
-  - Sliding window → **Live charts / scroll**
-  - Autocomplete → **Trie**
-  - Dependency resolution → **Graph / Topological Sort**
-- Key idea: Identify the **pattern first**, then implement **optimal solution**.
-
-</details>
-
-<details>
-<summary>Example 1: Next Greater Element (Stack)</summary>
-
-```js
-function nextGreater(nums){
-  const stack=[], res=Array(nums.length).fill(-1);
-  for(let i=0;i<nums.length;i++){
-    while(stack.length && nums[i]>nums[stack[stack.length-1]]){
-      res[stack.pop()]=nums[i];
-    }
-    stack.push(i);
-  }
-  return res;
-}
-
-```
-Use Case: Layout/render calculations, DOM animations.
-
-</details> <details> <summary>Example 2: Daily Temperatures (Monotonic Stack)</summary>
-```js
-function dailyTemperatures(T){
-  const stack=[], res=Array(T.length).fill(0);
-  for(let i=0;i<T.length;i++){
-    while(stack.length && T[i]>T[stack[stack.length-1]]){
-      let idx=stack.pop();
-      res[idx]=i-idx;
-    }
-    stack.push(i);
-  }
-  return res;
-}
-```
-
-Use Case: Scheduling, animation delays, next-event computation.
-
-</details> <details> <summary>Example 3: Sliding Window Maximum (Queue)</summary>
-
-Already covered in Queue Section, used in live UI streaming, charts, scroll windows.
-
-</details> <details> <summary>Tip</summary>
-
-Focus on patterns first, then implementation.
-
-Identify Stack / Queue / Sliding Window / Trie / Graph / DP in UI scenarios.
-
-Keep JS/ES6 idiomatic solutions.
-
-Use <details> for wiki cheat sheet readability.
-
-</details> 
