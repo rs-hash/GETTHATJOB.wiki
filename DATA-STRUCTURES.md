@@ -701,7 +701,10 @@ class Trie{
   }
 }
 ```
-</details> <details> <summary>Concept: Heap (Min/Max)</summary>
+</details> 
+
+<details> 
+<summary>Concept: Heap (Min/Max)</summary>
 
 Complete binary tree; parent smaller/larger than children.
 
@@ -709,7 +712,10 @@ Efficient for priority operations, top-K, streaming data.
 
 See MinHeap examples in Queue Section.
 
-</details> <details> <summary>Concept: Graphs</summary>
+</details> 
+
+<details> 
+<summary>Concept: Graphs</summary>
 
 Represent relationships; adjacency list for efficient storage.
 
@@ -734,8 +740,7 @@ function bfs(graph,start){
   }
   return result;
 }
-```
-```js
+
 // Example adjacency list
 const graph={
   0:[1,2],
@@ -749,7 +754,10 @@ Why Graph: BFS ensures level-by-level processing; adjacency list saves memory fo
 
 </details> 
 
-<details> <summary>Problem: Number of Islands (Grid BFS/DFS)</summary>
+<details>
+
+ <summary>Problem: Number of Islands (Grid BFS/DFS)</summary>
+
 ```js
 function numIslands(grid){
   const m=grid.length,n=grid[0].length;
@@ -769,7 +777,7 @@ function numIslands(grid){
 Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
 
 </details> 
----
+
 
 ## Section 7: 💡 Front-End Focused Patterns
 
