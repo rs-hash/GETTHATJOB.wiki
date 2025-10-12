@@ -414,11 +414,12 @@ function maxSlidingWindow(nums,k){
   }
   return res;
 }
+```
 </details> <details> <summary>Problem 2: Rotten Oranges (BFS)</summary>
 
 Description: Grid where rotten oranges infect neighbors per minute; find minimum time.
 Why Queue: BFS ensures level-by-level traversal simulates time steps.
-
+```js
 function orangesRotting(grid){
   const m=grid.length, n=grid[0].length;
   const queue=[];
@@ -447,11 +448,12 @@ function orangesRotting(grid){
   }
   return fresh>0?-1:minutes;
 }
-
+```
 </details> <details> <summary>Problem 3: Kth Largest Element (Min Heap)</summary>
 
 Description: Find Kth largest element in array.
 Why Heap: Maintains top K efficiently without sorting entire array.
+```js
 class MinHeap {
   constructor(){ this.heap=[]; }
   insert(val){ 
@@ -480,7 +482,8 @@ class MinHeap {
   }
   peek(){ return this.heap[0]; }
 }
-
+```
+```js
 function findKthLargest(nums,k){
   const heap=new MinHeap();
   for(let n of nums){
@@ -489,6 +492,7 @@ function findKthLargest(nums,k){
   }
   return heap.peek();
 }
+```
 </details> ```
 ## Section 3: 🔗 Set / Map / Hash Tables
 
@@ -516,11 +520,12 @@ function twoSum(nums,target){
   }
   return [];
 }
+```
 </details> <details> <summary>Problem 2: Longest Substring Without Repeating Characters</summary>
 
 Description: Find maximum length substring without repeating characters.
 Why Set: Efficiently track unique characters in sliding window.
-
+```js
 function lengthOfLongestSubstring(s){
   const set=new Set();
   let l=0,res=0;
@@ -531,4 +536,5 @@ function lengthOfLongestSubstring(s){
   }
   return res;
 }
+```
 </details> ```
