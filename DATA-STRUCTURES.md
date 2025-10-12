@@ -1,6 +1,6 @@
 
 
-# 🧠 Data Structures & Algorithms — Core Patterns & Identification Guide
+# 1. 🧠 Data Structures & Algorithms — Core Patterns & Identification Guide
 
 > A practical reference for engineers to quickly recognize which **data structure** or **algorithmic pattern** fits a problem.
 
@@ -8,46 +8,6 @@
 
 <details>
 <summary>🧱 Data Structure Patterns</summary>
-
-| # | Data Structure | When to Use / How to Identify | Common Problems / Examples |
-|---|----------------|-------------------------------|-----------------------------|
-| **1** | **Stack (LIFO)** | Problem involves **reversing**, **nested structures**, **matching pairs**, or **undo/redo** logic. | Valid Parentheses, Min Stack, Decode String, Next Greater Element, Simplify Path |
-| **2** | **Queue (FIFO)** | Problem involves **processing in order** or **first come, first served** behavior. | Implement Stack using Queues, Rotten Oranges, Sliding Window, BFS |
-| ... | ... | ... | ... |
-
-</details>
-
----
-
-<details>
-<summary>⚙️ Algorithmic Pattern Quick Reference</summary>
-
-| # | Algorithm Type | When to Think of It | Core Logic / Idea |
-|---|----------------|---------------------|--------------------|
-| **1** | **DFS** | Explore all paths deeply. | Use recursion or stack. |
-| **2** | **BFS** | Shortest path or minimum steps. | Use queue; level-by-level. |
-| ... | ... | ... | ... |
-
-</details>
-
----
-
-<details>
-<summary>🧩 Problem Recognition by Keyword Clues</summary>
-
-| Keyword or Phrase | Likely Pattern |
-|--------------------|----------------|
-| “balanced”, “matching”, “valid” | Stack |
-| “shortest path”, “levels” | BFS |
-| “window”, “substring” | Sliding Window |
-
-</details>
-
-> A practical reference for engineers to quickly recognize which **data structure** or **algorithmic pattern** fits a problem.
-
----
-
-## 🧱 Data Structure Patterns
 
 | # | Data Structure | When to Use / How to Identify | Common Problems / Examples |
 |---|----------------|-------------------------------|-----------------------------|
@@ -72,9 +32,13 @@
 | **19** | **Sliding Window** | Find **subarray/substring** that satisfies a condition (sum, unique chars, etc.). | Longest Substring Without Repeating, Minimum Window Substring |
 | **20** | **Topological Sort** | Ordering tasks with **dependencies** (DAGs). | Course Schedule, Build Order, Dependency Resolution |
 
+
+</details>
+
 ---
 
-## ⚙️ Algorithmic Pattern Quick Reference
+<details>
+<summary>⚙️ Algorithmic Pattern Quick Reference</summary>
 
 | # | Algorithm Type | When to Think of It | Core Logic / Idea |
 |---|----------------|---------------------|--------------------|
@@ -91,7 +55,12 @@
 
 ---
 
-## 🧩 Problem Recognition by Keyword Clues
+</details>
+
+---
+
+<details>
+<summary>🧩 Problem Recognition by Keyword Clues</summary>
 
 | Keyword or Phrase | Likely Pattern |
 |--------------------|----------------|
@@ -113,7 +82,13 @@
 
 ---
 
-## 🧩 Example Mapping: Common Problems → Core Pattern
+
+</details>
+
+---
+<details>
+<summary>
+🧩 Example Mapping: Common Problems → Core Pattern</summary>
 
 | Problem | Pattern | Key DS/Algo |
 |----------|----------|--------------|
@@ -135,7 +110,14 @@
 
 ---
 
-## 🧭 Quick Rule of Thumb
+
+</details>
+
+---
+<details>
+<summary>🧭 Quick Rule of Thumb </summary>
+
+<!-- Your tables or content go here -->
 
 | Problem Type | Think Of |
 |---------------|-----------|
@@ -150,13 +132,26 @@
 | **Prefix or Text Search** | Trie |
 | **Disjoint Groups** | Union-Find |
 
+</details>
+
+
 ---
 
-✅ **Tip:**  
+
+
+<details>
+<summary>✅ Tip:  </summary>
+
+
 When you read a new problem, ask yourself:  
 > “What is the *core relationship* between elements — sequence, hierarchy, or connection?”  
 
 That answer almost always points to the **right data structure** and **pattern**.
+
+</details>
+
+---
+
 
 <details>
 <summary><h2> 1. 🧠 Stack — Complete Guide</h2></summary>
