@@ -1,4 +1,3 @@
-# 📚 Data Structures for Senior Front-End Engineers
 
 # 🧠 Data Structures & Algorithms — Core Patterns & Identification Guide
 
@@ -118,7 +117,7 @@ When you read a new problem, ask yourself:
 That answer almost always points to the **right data structure** and **pattern**.
 
 <details>
-<summary><h2>🧠 Stack — Complete Guide</h2></summary>
+<summary><h2> 1. 🧠 Stack — Complete Guide</h2></summary>
 
 ---
 
