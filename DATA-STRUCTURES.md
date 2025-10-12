@@ -1,5 +1,122 @@
 # 📚 Data Structures for Senior Front-End Engineers
 
+# 🧠 Data Structures & Algorithms — Core Patterns & Identification Guide
+
+> A practical reference for engineers to quickly recognize which **data structure** or **algorithmic pattern** fits a problem.
+
+---
+
+## 🧱 Data Structure Patterns
+
+| # | Data Structure | When to Use / How to Identify | Common Problems / Examples |
+|---|----------------|-------------------------------|-----------------------------|
+| **1** | **Stack (LIFO)** | Problem involves **reversing**, **nested structures**, **matching pairs**, or **undo/redo** logic. | Valid Parentheses, Min Stack, Decode String, Next Greater Element, Simplify Path |
+| **2** | **Queue (FIFO)** | Problem involves **processing in order** or **first come, first served** behavior. | Implement Stack using Queues, Rotten Oranges, Sliding Window, BFS |
+| **3** | **Deque (Double-ended Queue)** | Need to **add/remove from both ends** efficiently (often in sliding window problems). | Sliding Window Maximum, Moving Average |
+| **4** | **Linked List** | Dynamic data with frequent insertions/deletions, or when traversal/sequence manipulation is needed. | Reverse Linked List, Detect Cycle, Merge Two Sorted Lists, Reorder List |
+| **5** | **Hash Map / Hash Set** | Fast **lookup**, **counting**, or **duplicate detection**. | Two Sum, Group Anagrams, LRU Cache, Longest Substring Without Repeating Characters |
+| **6** | **Heap / Priority Queue** | Need to **find min/max quickly** or **process by priority/order**. | Kth Largest Element, Merge K Sorted Lists, Top K Frequent Elements, Median Finder |
+| **7** | **Tree (Binary Tree, BST)** | Problems about **hierarchy**, **recursion**, or **relationships** (parent-child). | Traversals (Inorder/Preorder/Postorder), Lowest Common Ancestor, Validate BST |
+| **8** | **Graph** | Problems involving **connections**, **paths**, or **networks**. | DFS, BFS, Dijkstra’s Algorithm, Topological Sort, Detect Cycle |
+| **9** | **Trie (Prefix Tree)** | **Word/prefix search**, **autocomplete**, or **dictionary**-like problems. | Implement Trie, Word Search II, Replace Words |
+| **10** | **Union-Find (Disjoint Set)** | Need to **track connected components** or **merge sets efficiently**. | Number of Islands, Kruskal’s MST, Redundant Connection |
+| **11** | **Array / Two Pointers** | Linear data, often **sorted** or requiring **in-place** transformation. | Two Sum II, Move Zeroes, Container With Most Water, Remove Duplicates |
+| **12** | **Matrix / Grid** | 2D traversal, spatial movement, or game board problems. | Number of Islands, Game of Life, Spiral Matrix |
+| **13** | **String** | Pattern matching, substring search, or character frequency analysis. | Longest Palindrome, Anagrams, KMP Algorithm, Sliding Window Substring |
+| **14** | **Dynamic Programming (DP Table / Memoization)** | Problem has **overlapping subproblems** and **optimal substructure**. | Fibonacci, Climbing Stairs, Coin Change, Longest Common Subsequence |
+| **15** | **Greedy Algorithms** | Choose the **best local option** at each step — often optimization or scheduling problems. | Interval Scheduling, Jump Game, Huffman Encoding |
+| **16** | **Backtracking / Recursion** | Problem requires **exploring all possibilities** or **building combinations/permutations**. | Subsets, Permutations, N-Queens, Sudoku Solver |
+| **17** | **Divide and Conquer** | Problem can be **split into independent subproblems**, then combined. | Merge Sort, Quick Sort, Binary Search |
+| **18** | **Binary Search (on array or answer)** | Input is **sorted**, or you can phrase question as “find smallest/largest X satisfying condition”. | Search in Rotated Array, Find Peak Element, Minimum in Rotated Sorted Array |
+| **19** | **Sliding Window** | Find **subarray/substring** that satisfies a condition (sum, unique chars, etc.). | Longest Substring Without Repeating, Minimum Window Substring |
+| **20** | **Topological Sort** | Ordering tasks with **dependencies** (DAGs). | Course Schedule, Build Order, Dependency Resolution |
+
+---
+
+## ⚙️ Algorithmic Pattern Quick Reference
+
+| # | Algorithm Type | When to Think of It | Core Logic / Idea |
+|---|----------------|---------------------|--------------------|
+| **1** | **DFS (Depth First Search)** | Explore all paths deeply (trees, graphs, recursion). | Use stack or recursion; go deep before wide. |
+| **2** | **BFS (Breadth First Search)** | Shortest path or minimum steps. | Use queue; level-by-level traversal. |
+| **3** | **Binary Search** | Sorted data or monotonic condition. | Divide range in half each step. |
+| **4** | **Two Pointers** | Compare/move through sorted arrays or strings. | One pointer moves ahead, one lags or scans. |
+| **5** | **Sliding Window** | Optimize contiguous subarray/substring problems. | Expand & shrink window to meet condition. |
+| **6** | **Recursion** | Nested structure (tree, DFS). | Base case + smaller subproblem call. |
+| **7** | **Dynamic Programming** | Optimal substructure + overlapping subproblems. | Cache previous results to avoid recomputation. |
+| **8** | **Greedy** | Always pick best immediate option. | Local choices lead to global optimum. |
+| **9** | **Backtracking** | Try all possible combinations with pruning. | Recursive search + undo step (pop). |
+| **10** | **Union-Find / DSU** | Detect connectivity, grouping, or cycles. | Union sets + find representative parent. |
+
+---
+
+## 🧩 Problem Recognition by Keyword Clues
+
+| Keyword or Phrase | Likely Pattern |
+|--------------------|----------------|
+| “balanced”, “matching”, “valid” | Stack |
+| “undo”, “redo”, “back” | Stack / History |
+| “first come, first served” | Queue |
+| “shortest path”, “levels” | BFS |
+| “deep”, “recursive”, “traverse” | DFS / Recursion |
+| “next greater/smaller” | Monotonic Stack |
+| “subarray”, “substring”, “window” | Sliding Window |
+| “sorted”, “min/max”, “binary condition” | Binary Search |
+| “connected components”, “islands” | DFS / Union-Find |
+| “prefix”, “dictionary”, “autocomplete” | Trie |
+| “dependencies”, “order” | Topological Sort |
+| “maximize/minimize” | Greedy / DP |
+| “ways”, “count”, “longest/shortest” | Dynamic Programming |
+| “combinations”, “permutations”, “all possibilities” | Backtracking |
+| “merge”, “split”, “half” | Divide and Conquer |
+
+---
+
+## 🧩 Example Mapping: Common Problems → Core Pattern
+
+| Problem | Pattern | Key DS/Algo |
+|----------|----------|--------------|
+| Valid Parentheses | Matching | Stack |
+| Two Sum | Lookup | Hash Map |
+| Reverse Linked List | Traversal | Linked List |
+| Level Order Traversal | Layered | BFS + Queue |
+| Binary Tree Inorder | Recursive / Iterative | Stack or Recursion |
+| Course Schedule | Dependency | Topological Sort |
+| Longest Substring Without Repeating | Window | Sliding Window + Hash Map |
+| Kth Largest Element | Priority | Heap |
+| Merge Intervals | Sorting + Merge | Greedy |
+| Coin Change | Optimal | Dynamic Programming |
+| Subsets / Permutations | Explore All | Backtracking |
+| Number of Islands | Connected Components | DFS / BFS |
+| Trapping Rain Water | Boundary Logic | Monotonic Stack |
+| Search in Rotated Array | Divide Range | Binary Search |
+| Word Search II | Prefix Search | Trie + Backtracking |
+
+---
+
+## 🧭 Quick Rule of Thumb
+
+| Problem Type | Think Of |
+|---------------|-----------|
+| **Nested / Balanced** | Stack |
+| **Sequential / Order-Based** | Queue |
+| **Relationships / Hierarchy** | Tree |
+| **Connections / Networks** | Graph |
+| **Optimal Choice / State** | Dynamic Programming |
+| **Exploring All Paths** | Backtracking |
+| **Finding Boundaries / Min/Max** | Binary Search or Greedy |
+| **Sorted + Fast Lookup** | Binary Search Tree / Heap |
+| **Prefix or Text Search** | Trie |
+| **Disjoint Groups** | Union-Find |
+
+---
+
+✅ **Tip:**  
+When you read a new problem, ask yourself:  
+> “What is the *core relationship* between elements — sequence, hierarchy, or connection?”  
+
+That answer almost always points to the **right data structure** and **pattern**.
+
 <details>
 <summary><h2>🧠 Stack — Complete Guide</h2></summary>
 
