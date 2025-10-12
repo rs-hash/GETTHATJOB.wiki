@@ -493,7 +493,7 @@ function findKthLargest(nums,k){
   return heap.peek();
 }
 ```
-</details> ```
+</details> 
 ## Section 3: 🔗 Set / Map / Hash Tables
 
 <details>
