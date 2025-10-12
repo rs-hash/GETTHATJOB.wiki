@@ -3,7 +3,7 @@
 1. https://learnersbucket.com/
 
 ## INTERVIEW PREP LATEST
-1. https://github.com/rs-hash/GETTHATJOB/wiki/DATA-STRUCTURES
+1. [DATA-STRUCTURES](https://github.com/rs-hash/GETTHATJOB/wiki/DATA-STRUCTURES)
 
 ## Preparation
 1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
