@@ -769,8 +769,10 @@ function numIslands(grid){
 Why Graph/Grid: Treat each land cell as a node; DFS/BFS finds connected components.
 
 </details> 
+---
 
 ## Section 7: 💡 Front-End Focused Patterns
+
 
 <details>
 <summary>Concept</summary>
