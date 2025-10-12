@@ -2,6 +2,9 @@
 1. https://frontendlead.com/handbook/introduction 
 1. https://learnersbucket.com/
 
+## INTERVIEW PREP LATEST
+1. https://github.com/rs-hash/GETTHATJOB/wiki/DATA-STRUCTURES
+
 ## Preparation
 1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
 1. [Quick-preparation 1](https://github.com/rs-hash/GETTHATJOB/wiki/Quick-preparation-%E2%80%90-1)
