@@ -1,5 +1,47 @@
 
+
 # 🧠 Data Structures & Algorithms — Core Patterns & Identification Guide
+
+> A practical reference for engineers to quickly recognize which **data structure** or **algorithmic pattern** fits a problem.
+
+---
+
+<details>
+<summary>🧱 Data Structure Patterns</summary>
+
+| # | Data Structure | When to Use / How to Identify | Common Problems / Examples |
+|---|----------------|-------------------------------|-----------------------------|
+| **1** | **Stack (LIFO)** | Problem involves **reversing**, **nested structures**, **matching pairs**, or **undo/redo** logic. | Valid Parentheses, Min Stack, Decode String, Next Greater Element, Simplify Path |
+| **2** | **Queue (FIFO)** | Problem involves **processing in order** or **first come, first served** behavior. | Implement Stack using Queues, Rotten Oranges, Sliding Window, BFS |
+| ... | ... | ... | ... |
+
+</details>
+
+---
+
+<details>
+<summary>⚙️ Algorithmic Pattern Quick Reference</summary>
+
+| # | Algorithm Type | When to Think of It | Core Logic / Idea |
+|---|----------------|---------------------|--------------------|
+| **1** | **DFS** | Explore all paths deeply. | Use recursion or stack. |
+| **2** | **BFS** | Shortest path or minimum steps. | Use queue; level-by-level. |
+| ... | ... | ... | ... |
+
+</details>
+
+---
+
+<details>
+<summary>🧩 Problem Recognition by Keyword Clues</summary>
+
+| Keyword or Phrase | Likely Pattern |
+|--------------------|----------------|
+| “balanced”, “matching”, “valid” | Stack |
+| “shortest path”, “levels” | BFS |
+| “window”, “substring” | Sliding Window |
+
+</details>
 
 > A practical reference for engineers to quickly recognize which **data structure** or **algorithmic pattern** fits a problem.
 
