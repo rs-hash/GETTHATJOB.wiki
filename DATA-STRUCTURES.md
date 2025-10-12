@@ -386,3 +386,149 @@ function simplifyPath(path) {
 
 ```
 </details> 
+
+## Section 2: 🧮 Queue & Priority Queue
+
+<details>
+<summary>Concept: Queue / Priority Queue</summary>
+
+- **Queue (FIFO):** First-In-First-Out, used in BFS, event scheduling, streaming.  
+- **Priority Queue / Heap:** Efficiently retrieve min/max, used in Top-K, task scheduling.
+
+</details>
+
+<details>
+<summary>Problem 1: Sliding Window Maximum</summary>
+
+**Description:** Find max in every window of size `k`.  
+**Why Queue/Deque:** Keep candidate maximums efficiently.
+
+```js
+function maxSlidingWindow(nums,k){
+  const res=[], deque=[];
+  for(let i=0;i<nums.length;i++){
+    while(deque.length && deque[0]<=i-k) deque.shift();
+    while(deque.length && nums[i]>=nums[deque[deque.length-1]]) deque.pop();
+    deque.push(i);
+    if(i>=k-1) res.push(nums[deque[0]]);
+  }
+  return res;
+}
+</details> <details> <summary>Problem 2: Rotten Oranges (BFS)</summary>
+
+Description: Grid where rotten oranges infect neighbors per minute; find minimum time.
+Why Queue: BFS ensures level-by-level traversal simulates time steps.
+
+function orangesRotting(grid){
+  const m=grid.length, n=grid[0].length;
+  const queue=[];
+  let fresh=0, minutes=0;
+  
+  for(let i=0;i<m;i++)
+    for(let j=0;j<n;j++){
+      if(grid[i][j]===2) queue.push([i,j]);
+      else if(grid[i][j]===1) fresh++;
+    }
+
+  const dirs=[[0,1],[1,0],[0,-1],[-1,0]];
+  while(queue.length && fresh>0){
+    let sz=queue.length;
+    for(let i=0;i<sz;i++){
+      const [x,y]=queue.shift();
+      for(let [dx,dy] of dirs){
+        const nx=x+dx, ny=y+dy;
+        if(nx<0||ny<0||nx>=m||ny>=n||grid[nx][ny]!==1) continue;
+        grid[nx][ny]=2;
+        queue.push([nx,ny]);
+        fresh--;
+      }
+    }
+    minutes++;
+  }
+  return fresh>0?-1:minutes;
+}
+
+</details> <details> <summary>Problem 3: Kth Largest Element (Min Heap)</summary>
+
+Description: Find Kth largest element in array.
+Why Heap: Maintains top K efficiently without sorting entire array.
+class MinHeap {
+  constructor(){ this.heap=[]; }
+  insert(val){ 
+    this.heap.push(val); 
+    let i=this.heap.length-1; 
+    while(i>0){ 
+      const p=Math.floor((i-1)/2); 
+      if(this.heap[p]<=this.heap[i]) break; 
+      [this.heap[p],this.heap[i]]=[this.heap[i],this.heap[p]]; 
+      i=p; 
+    }
+  }
+  pop(){ 
+    if(this.heap.length===1) return this.heap.pop();
+    const top=this.heap[0]; this.heap[0]=this.heap.pop();
+    let i=0;
+    while(true){
+      let left=2*i+1, right=2*i+2, smallest=i;
+      if(left<this.heap.length && this.heap[left]<this.heap[smallest]) smallest=left;
+      if(right<this.heap.length && this.heap[right]<this.heap[smallest]) smallest=right;
+      if(smallest===i) break;
+      [this.heap[i],this.heap[smallest]]=[this.heap[smallest],this.heap[i]];
+      i=smallest;
+    }
+    return top;
+  }
+  peek(){ return this.heap[0]; }
+}
+
+function findKthLargest(nums,k){
+  const heap=new MinHeap();
+  for(let n of nums){
+    heap.insert(n);
+    if(heap.heap.length>k) heap.pop();
+  }
+  return heap.peek();
+}
+</details> ```
+## Section 3: 🔗 Set / Map / Hash Tables
+
+<details>
+<summary>Concept</summary>
+
+- **Set:** Stores unique values. Fast existence checks.  
+- **Map / Object / ES6 Map:** Key-value store. Average O(1) lookup.  
+- **Hash Table:** Underlying implementation for JS objects/sets.
+
+</details>
+
+<details>
+<summary>Problem 1: Two Sum</summary>
+
+**Description:** Find indices of two numbers that sum to target.  
+**Why Map:** Allows O(1) lookup for complement.
+
+```js
+function twoSum(nums,target){
+  const map=new Map();
+  for(let i=0;i<nums.length;i++){
+    if(map.has(target-nums[i])) return [map.get(target-nums[i]),i];
+    map.set(nums[i],i);
+  }
+  return [];
+}
+</details> <details> <summary>Problem 2: Longest Substring Without Repeating Characters</summary>
+
+Description: Find maximum length substring without repeating characters.
+Why Set: Efficiently track unique characters in sliding window.
+
+function lengthOfLongestSubstring(s){
+  const set=new Set();
+  let l=0,res=0;
+  for(let r=0;r<s.length;r++){
+    while(set.has(s[r])) set.delete(s[l++]);
+    set.add(s[r]);
+    res=Math.max(res,r-l+1);
+  }
+  return res;
+}
+</details> ```
