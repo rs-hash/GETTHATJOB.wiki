@@ -4,6 +4,7 @@
 
 ## INTERVIEW PREP LATEST
 1. [DATA-STRUCTURES](https://github.com/rs-hash/GETTHATJOB/wiki/DATA-STRUCTURES)
+1. [JS-CODING-CHALLENGES](https://github.com/rs-hash/GETTHATJOB/wiki/MUST-SEE-JS-CODING-CHALLENGES)
 
 ## Preparation
 1. [Preparation sites](https://github.com/rs-hash/GETTHATJOB/wiki/Sites-to-Practice)
