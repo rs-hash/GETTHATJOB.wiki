@@ -1,4 +1,4 @@
-<details> <summary>✅ Easy — Two Sum</summary>
+<details> <summary>✅ 1. Easy — Two Sum</summary>
 
 > * Idea: Hash map of complements for O(n).
 > * Complexity: O(n) time, O(n) space.
@@ -19,7 +19,9 @@ function twoSum(nums, target) {
 }
 ```
 </details> 
- </details> <details> <summary>✅ Easy — Valid Parentheses</summary>
+ </details> 
+
+<details> <summary>✅ 2. Easy — Valid Parentheses</summary>
 
 
 > 1. Idea: Stack, push opens, match closes.
