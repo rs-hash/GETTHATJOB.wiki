@@ -6,20 +6,134 @@
 <details>
 <summary>Solution</summary>
 
+# 🧩 Two Sum — JavaScript (Brute Force → Optimal Hash Map)
+
+> **Problem:**  
+> Given an array of integers `nums` and an integer `target`, return the **indices** of the two numbers such that they add up to the target.  
+> You may assume that each input has **exactly one solution**, and you **may not use the same element twice**.
+
+---
+
+### 📘 Summary
+
+| Approach | Time | Space | Notes |
+|-----------|------|-------|-------|
+| 🐢 Brute Force | O(n²) | O(1) | Simple but slow |
+| ⚡ Hash Map (Optimal) | ✅ O(n) | O(n) | Best solution |
+
+---
+
+<details>
+<summary><b>🧠 Step 1: Brute Force — O(n²)</b></summary>
+
+### 💡 Idea  
+Compare every pair `(i, j)` and return when `nums[i] + nums[j] === target`.
+
 ```js
-// Two Sum: return indices of two numbers that add up to target
-function twoSum(nums, target) {
-  const map = new Map();
+function twoSumBrute(nums, target) {
   for (let i = 0; i < nums.length; i++) {
-    const need = target - nums[i];
-    if (map.has(need)) return [map.get(need), i];
-    map.set(nums[i], i);
+    for (let j = i + 1; j < nums.length; j++) {
+      if (nums[i] + nums[j] === target) {
+        return [i, j];
+      }
+    }
   }
-  return null;
 }
 ```
+
+**🧾 Example**
+
+```js
+twoSumBrute([1, 4, 6, 8], 10);
+// Pair (4,6) → indices [1,2]
+```
+
+**⏱️ Complexity**
+- Time: O(n²)
+- Space: O(1)
+</details>
+
+---
+
+<details open>
+<summary><b>⚡ Step 2: Optimal Solution — Hash Map (O(n))</b></summary>
+
+### 💡 Idea  
+For each number, check if its complement (`target - num`) exists in a hash map.  
+If it does, return both indices; if not, store the number in the map.
+
+```js
+function twoSum(nums, target) {
+  const map = new Map(); // number → index
+  for (let i = 0; i < nums.length; i++) {
+    const complement = target - nums[i];
+    if (map.has(complement)) {
+      return [map.get(complement), i];
+    }
+    map.set(nums[i], i);
+  }
+}
+```
+
+---
+
+### 🧩 Dry Run Example
+
+```js
+const nums = [5, 1, 7, 2, 9];
+const target = 8;
+```
+
+| i | nums[i] | complement | map (before) | Found? | Action |
+|---|----------|-------------|---------------|---------|---------|
+| 0 | 5 | 3 | {} | ❌ | Add (5 → 0) |
+| 1 | 1 | 7 | {5:0} | ❌ | Add (1 → 1) |
+| 2 | 7 | 1 | {5:0,1:1} | ✅ | Found complement 1 → return [1,2] |
+
+✅ **Output → [1, 2]**  
+(`nums[1] + nums[2] = 1 + 7 = 8`)
+
+---
+
+### ✅ Complexity
+
+| Metric | Complexity |
+|---------|-------------|
+| Time | **O(n)** |
+| Space | **O(n)** |
+| Reasoning | Single-pass with constant-time lookups |
+
+---
+
+### 🧪 Test Cases
+
+```js
+console.log(twoSum([2, 7, 11, 15], 9));   // [0, 1]
+console.log(twoSum([3, 2, 4], 6));        // [1, 2]
+console.log(twoSum([3, 3], 6));           // [0, 1]
+console.log(twoSum([5, 1, 7, 2, 9], 8));  // [1, 2]
+```
+
+---
+
+### 🧠 Senior Dev Insight  
+> “I started with a brute-force baseline for correctness, then optimized using a hash map for O(n) time.  
+> This same pattern—using a lookup table to avoid nested loops—is common in front-end performance work,  
+> like caching computed layouts, memoizing API results, or optimizing React state updates.”
+
+</details>
+
+---
+
+### 🏁 Final Takeaway
+
+| When to Use | Approach |
+|--------------|-----------|
+| Small arrays or prototypes | Brute Force |
+| Real apps, interviews, or large data | ✅ Hash Map (O(n)) |
+
 </details> 
- </details> 
+</details> 
 
 <details> <summary>✅ 2. Easy — Valid Parentheses</summary>
 
